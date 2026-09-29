@@ -1,0 +1,10 @@
+.box{
+  width: 90%;
+  padding: 0 10rpx;
+  margin: 100rpx auto;
+  position: relative;
+}
+
+.juggle{
+  margin-left: 200rpx;
+}

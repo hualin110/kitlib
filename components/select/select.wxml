@@ -1,0 +1,20 @@
+<!--components/select/select.wxml-->
+<view class='select {{type}}'>
+    <view class='select-value' bindtap='showList'>
+      <view class='{{selected == 2?"black":"gray"}}'>
+        <text wx:if="{{!showText && type}}">请选择</text>
+        <text wx:elif="{{!showText}}">请选择身份</text>
+        <text wx:else="{{showText}}">{{showText}}</text>
+      </view>
+        
+        <i class="top-arrow {{showSelect == true?'rotate-up':'rotate-down'}}"></i>
+    </view>
+    <scroll-view scroll-y='true' class='select-list' wx:if="{{showSelect}}">
+      <view class='select-item {{item.selected == true ? "selected":""}}' wx:for='{{options}}' wx:key='value' catchtap='onItemTap' data-selected="{{item.selected}}" data-value="{{item.value}}" data-label="{{item.label}}" data-title='{{item.label}}' data-index='{{item.id}}'>
+        <view class="select-item-txt">
+          <text>{{item.label}}</text>
+        </view>
+      </view>
+    </scroll-view>
+</view>
+<view wx:if="{{showSelect}}" class='shadow-box' bindtap='close' style='height:{{windowHeight}}px;width:{{windowWidth}}px;'></view>

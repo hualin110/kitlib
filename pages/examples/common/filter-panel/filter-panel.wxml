@@ -1,0 +1,14 @@
+<!--pages/examples/common/filter-panel/filter-panel.wxml-->
+<!-- 业务模块示例：common/filter-panel（区别于 components/filter-panel 的 UI 壳示例，见 pages/examples/components/filter-panel） -->
+<view class="container">
+  <view class="toolbar">
+    <button class="btn" type="primary" size="mini" bindtap="togglePanel">{{visible ? '隐藏筛选面板' : '显示筛选面板'}}</button>
+  </view>
+  <view class="result" wx:if="{{result.length}}">
+    <view class="result-title">最近操作：{{resultType}}</view>
+    <view class="result-item" wx:for="{{result}}" wx:key="id">
+      {{item.id}}：{{item.selectedLabel || '未选择'}}
+    </view>
+  </view>
+</view>
+<filter-panel wx:if="{{visible}}" generic:selectable="pricegroup" category="wc_normal" bindmlsure="onSure" bindmlreset="onReset" bindmlclose="onCloseTap" source="{{source}}" data-id="{{item.id}}" keywords="{{item.fieldId}}" query="{{query}}" visible="{{visible}}" buttons="{{item.buttons}}"></filter-panel>

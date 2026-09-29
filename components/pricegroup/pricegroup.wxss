@@ -1,0 +1,29 @@
+/* components/pricegroup/pricegroup.wxss */
+.li {
+  text-align: center;
+  font-size: 28rpx;
+  line-height: 88rpx;
+  color: #2a2a00;
+  border-top: 1rpx solid #eee;
+  position: relative;
+}
+
+.li:nth-child(1) {
+  border-top: 0 none;
+}
+
+.li .active{
+  color: #e95533;
+}
+
+.wc_normal .active {
+  color: #e95533;
+}
+
+.cm .active,.cm_normal .active  {
+  color: #EDB50C;
+}
+
+.cm-hk .active {
+  color: #106FC4;
+}

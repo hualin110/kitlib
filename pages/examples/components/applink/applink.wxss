@@ -1,0 +1,4 @@
+/* pages/examples/applink/applink.wxss */
+.btnstyle{
+  margin: 80rpx 0;
+}

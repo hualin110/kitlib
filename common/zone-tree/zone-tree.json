@@ -1,0 +1,7 @@
+{
+  "component": true,
+  "usingComponents": {
+    "tree":"/components/tree/tree",
+    "filter-panel":"/components/filter-panel/filter-panel"
+  }
+}

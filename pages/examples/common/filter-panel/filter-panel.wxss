@@ -1,0 +1,27 @@
+/* pages/examples/common/filter-panel/filter-panel.wxss */
+.container {
+  padding: 20rpx;
+}
+
+.toolbar {
+  margin-bottom: 20rpx;
+}
+
+.result {
+  margin-bottom: 20rpx;
+  padding: 16rpx;
+  background: #f7f7f7;
+  border-radius: 8rpx;
+  font-size: 26rpx;
+  color: #666;
+}
+
+.result-title {
+  margin-bottom: 8rpx;
+  color: #333;
+  font-weight: bold;
+}
+
+.result-item {
+  line-height: 40rpx;
+}

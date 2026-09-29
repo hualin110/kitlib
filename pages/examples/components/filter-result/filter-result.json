@@ -1,0 +1,5 @@
+{
+  "usingComponents": {
+    "filter-result":"/components/filter-result/filter-result"
+  }
+}

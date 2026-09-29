@@ -1,0 +1,8 @@
+module.exports = {
+  favour: 'favour',
+  collect: 'collect',
+  collect1:'collect1',
+  dianpu:'dianpu',
+  agree:'agree',
+  agree1:'agree1'
+};

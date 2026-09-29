@@ -1,0 +1,4 @@
+<!--pages/examples/common/telpush/telpush.wxml-->
+<view class="login-container">
+  <telpush><button>授权获取手机号</button></telpush>
+</view>

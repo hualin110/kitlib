@@ -1,0 +1,42 @@
+/* pages/examples/modal/modal.wxss */
+.ex-modal{
+  width: 60%;
+  border-radius: 8rpx;
+  color: #ffffff;
+  text-align: center;
+  line-height: 80rpx;
+  background: #f00;
+  height: 80rpx;
+  margin: 50rpx auto;
+
+}
+
+.title-input{
+  font-size: 34rpx;
+  color: #333333;
+  text-align: center;
+  line-height: 110rpx;
+  height: 112rpx;
+}
+.input-placeholder{
+  color: #CECECE;
+}
+
+.box{
+  padding: 20rpx 0;
+}
+.text-content{
+  font-size: 36rpx;
+  color: #333333;
+  text-align: center;
+}
+.text-tip{
+  font-size: 24rpx;
+  color: #999999;
+  text-align: center;
+  margin-top: 20rpx;
+}
+
+.privacy-link{
+  display: inline-block;
+}

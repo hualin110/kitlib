@@ -1,0 +1,64 @@
+.share-friends {
+    width: 100%;
+    height: 100%;
+    position: fixed; 
+    top: 0;
+    left: 0;
+    z-index: 555; 
+  }
+  .share-friends .mask{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.35);
+  }
+  .share-friends .share-friends-box{
+    width: 100%;
+    text-align: center;
+    background: #FFFFFF;
+    border-radius: 40rpx 40rpx 0 0;
+    position: absolute;
+    left: 0; 
+    bottom: 0;
+  }
+  .share-friends-content{
+    padding: 60rpx 0;
+    border-bottom: 1rpx solid #EEEEEE;
+    display: flex;
+    justify-content: space-around;
+  }
+  .share-friends-icon image{
+    width: 88rpx;
+    height: 88rpx;
+    margin-bottom: 16rpx;
+  }
+  .share-icon-frist button{
+    line-height: 1.2;
+    margin: 0;
+    padding: 0;
+    border: 0; 
+    outline: none; 
+    background: #fff;
+  }
+  .share-icon-frist image{
+    width: 100rpx;
+    height: 100rpx;
+    margin-bottom: 6rpx;
+  }
+  .share-icon-frist button::after{
+    border: 0
+  }
+  .share-friends-icon text{
+    font-size: 24rpx;
+    color: #666666;
+    letter-spacing: 0.32px;
+    display: block;
+  }
+  .share-friends-cancel{
+    line-height: 100rpx;
+    font-size: 34rpx;
+    color: #666666;
+    letter-spacing: 0.46rpx;
+  }
+  
+  

@@ -1,0 +1,2 @@
+<!--pages/examples/saveimage/saveimage.wxml-->
+<saveimage url="https://picsum.photos/id/1020/180/130.jpg"></saveimage>

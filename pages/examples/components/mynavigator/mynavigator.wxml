@@ -1,0 +1,10 @@
+<!--pages/examples/mynavigator/mynavigator.wxml-->
+<view class='btn-box' wx:if="{{!showPage}}">
+  <mynavigator url="/pages/examples/filtergroup/filtergroup" open-type="redirect" target="self" data-title="新页面打开" data-index="">
+    <view class='showText'>在新页面打开</view>
+  </mynavigator>
+  <mynavigator url="/pages/examples/mynavigator/mynavigator?showPage=false" open-type="redirect" target="self" data-title="当前页打开" data-index="">
+    <view class='showText'>在当前页打开</view>
+  </mynavigator>
+</view>
+<view wx:else class='tpage'>当前页面</view>

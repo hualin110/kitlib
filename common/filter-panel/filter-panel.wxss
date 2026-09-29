@@ -1,0 +1,4 @@
+/* common/filter-panel/filter-panel.wxss */
+.group-scroll{
+  max-height: 716rpx;
+}

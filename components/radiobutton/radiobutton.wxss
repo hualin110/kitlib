@@ -1,0 +1,89 @@
+/* components/radiobutton/radiobutton.wxss */
+@import "/styles/global.wxss";
+@import "/styles/common.wxss";
+@import "/styles/icon.wxss";
+
+.collect .icon, .favor .icon {
+  color: #4a4a4a;
+  font-size: 50rpx;
+}
+
+.collect1.icon-wrapper{
+  width: 80rpx;
+  height: 80rpx;
+  opacity: 0.65;
+  background-color: #021031;
+  border-radius: 50%;
+  margin: 0 auto;
+}
+
+.collect1 .icon, .collect1 .icon.selected {
+  color: #fff;
+  font-size: 40rpx;
+  line-height: 80rpx;
+}
+
+.collect .icon.selected, .favor .icon.selected {
+  color: #f33;
+  font-size: 50rpx;
+}
+
+.label, .label.selected {
+  font-size: 28rpx;
+  color: #4a4a4a;
+}
+.dianpu.label .label{
+  font-size: 20rpx;
+  color: #333333;
+}
+.dianpu .icon{
+  font-size: 50rpx;
+  color: #333333;
+}
+.dianpu .icon.selected{
+  color: #E95533;
+}
+
+.agree .wrap{
+  width: 28rpx;
+  height: 28rpx;
+  border: 2rpx solid #999;
+}
+
+.agree .wrap.selected{
+  border: 2rpx solid #FE0808;
+  background-color: #FE0808;
+  overflow: hidden;
+}
+
+.agree .icon{
+  width: 28rpx;
+  height: 16rpx;
+  border-left:5rpx solid #fff;
+  border-bottom:5rpx solid #fff;
+  transform: translateX(-3rpx) rotate(-45deg);
+  -webkit-transform: translateX(-3rpx) rotate(-45deg);
+}
+
+.agree1 .wrap,.agree1 .wrap.selected{
+  width: 30rpx;
+  height: 30rpx;
+  border-radius: 50%;
+  border: 2rpx solid #C1C4CC;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* .agree1 .wrap.selected{
+  border: 2rpx solid #FE0808;
+  background-color: #FE0808;
+  overflow: hidden;
+} */
+
+.agree1 .icon{
+  width: 16rpx;
+  height: 16rpx;
+  background-color: #0076FF;
+  border-radius: 50%;
+}

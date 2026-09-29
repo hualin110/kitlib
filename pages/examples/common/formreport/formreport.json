@@ -1,0 +1,5 @@
+{
+  "usingComponents": {
+    "formreport":"/common/formreport/formreport"
+  }
+}

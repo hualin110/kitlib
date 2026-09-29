@@ -1,0 +1,5 @@
+{
+  "usingComponents": {
+    "qrcode":"/common/qrcode/qrcode"
+  }
+}

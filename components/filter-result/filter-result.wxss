@@ -1,0 +1,89 @@
+/* components/filter-result/filter-result.wxss */
+@import "./../../styles/global.wxss";
+@import "./../../styles/common.wxss";
+
+.filter {
+  height: 74rpx;
+  background-color: #fff;
+  border-bottom: 1rpx solid #eee;
+  position: relative;
+  z-index: 2;
+  display: flex;
+}
+
+.filter-nav {
+  height: 100%;
+  text-align: center;
+  font-size: 24rpx;
+  color: #333;
+  margin:0 10rpx;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.txt{
+  color:rgb(51,51,51);
+  white-space: nowrap;
+  /* display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1; */
+  /* 设置为想要的行数 */
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.txt.active{
+  color: #E95533;
+}
+
+.pointer_down {
+  width: 0;
+  height: 0;
+  border-top: 10rpx solid rgba(181, 181, 181, 1);
+  border-bottom: 10rpx solid rgba(0, 0, 0, 0);
+  border-left: 8rpx solid rgba(0, 0, 0, 0);
+  border-right: 8rpx solid rgba(0, 0, 0, 0);
+  display: inline-block;
+  margin: 5rpx 0 0;
+  transition: all 0.3s ease-in-out;
+  -webkit-transition: all 0.3s ease-in-out;
+  transform-origin: center center;
+  -webkit-transform-origin: center center;
+  -moz-transform-origin: center center;
+}
+
+.pointer_down.active {
+  /* margin:0; */
+  border-top: 10rpx solid rgba(226, 89, 74, 1);
+  border-bottom: 10rpx solid rgba(0, 0, 0, 0);
+  border-left: 8rpx solid rgba(0, 0, 0, 0);
+  border-right: 8rpx solid rgba(0, 0, 0, 0);
+}
+
+.pointer_down.selected {
+  margin: 0;
+  transform: rotateZ(180deg) translate3d(0, 10rpx, 0);
+  -webkit-transform: rotateZ(180deg) translate3d(0, 10rpx, 0);
+  -moz-transform: rotateZ(180deg) translateY3d(0, 10rpx, 0);
+}
+
+.filter-container .more {
+  background-color: #fff;
+  position: fixed;
+  top: 194rpx;
+  bottom: 0;
+}
+
+/*找房助手组件样式*/
+.cm_normal .txt.active{
+  color: #edb50c;
+}
+
+.cm_normal .pointer_down.active{
+  border-top: 10rpx solid #edb50c;
+  border-bottom: 10rpx solid rgba(0, 0, 0, 0);
+  border-left: 8rpx solid rgba(0, 0, 0, 0);
+  border-right: 8rpx solid rgba(0, 0, 0, 0);
+}

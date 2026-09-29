@@ -1,0 +1,40 @@
+<!--pages/examples/modal/modal.wxml-->
+<view class="ex-modal" bindtap="selectType">
+  正常modal
+</view>
+<view class="ex-modal" bindtap="selectType" data-type="auth-phone">
+  带传入type样式 auth-phone
+</view>
+<view class="ex-modal" bindtap="selectType" data-type="title-input">
+  输入标签内容样式 title-input
+</view>
+<view class="ex-modal" bindtap="selectType" data-type="vertical-modal">
+  输入标签内容样式 vertical-modal
+</view>
+<view wx:if="{{showModal}}">
+  <!-- 正常情况 -->
+  <modal bindmlattached='showImgCode' bindmlsure='bindSure' bindmlcancel='bindCancel' bindmlclose='resetImgCode' maskClickClose='{{false}}' title="{{title}}" content="{{content}}" mask="{{true}}" buttons="{{buttons}}" wx:if="{{!modalType}}">
+  </modal>
+  <!-- 带传入type样式 -->
+  <modal bindmlattached='showImgCode' bindmlsure='bindSure' bindmlcancel='bindCancel' bindmlclose='resetImgCode' maskClickClose='{{false}}' title="{{title}}" content="{{content}}" mask="{{true}}" buttons="{{buttons}}" type="auth-phone" wx:elif="{{modalType == 'auth-phone'}}">
+  </modal>
+  <modal bindmlattached='showImgCode' bindmlsure='bindTitleSure' bindmlcancel='bindCancel' bindmlclose='resetImgCode' maskClickClose='{{false}}' title="{{testTitle}}" content="{{testContent}}" mask="{{true}}" buttons="{{testButtons}}" type="title-input" wx:elif="{{modalType == 'title-input'}}">
+    <block>
+      <input class="title-input" placeholder-class="input-placeholder" type="text" placeholder="请输入" bindinput='inputChange' />
+    </block>
+  </modal>
+  <modal bindmlattached='showImgCode' bindmlsure='bindTitleSure' bindmlcancel='bindCancel' bindmlclose='resetImgCode' maskClickClose='{{false}}' title="{{testTitle}}" content="{{testContent}}" mask="{{true}}" buttons="{{testButtons}}" type="vertical-modal" wx:elif="{{modalType == 'vertical-modal'}}">
+    <view>
+      请您在阅读小程序前点击<mynavigator class="privacy-link" open-type="navigate" url="https://your-domain.example.com/agreement/privacy.html">《隐私权政策》</mynavigator>并仔细阅读。如您同意<mynavigator class="privacy-link" open-type="navigate" url="https://your-domain.example.com/agreement/privacy.html">《隐私权政策》</mynavigator>的全部内容，请点击“同意并继续”开始使用我们的服务。
+    </view>
+  </modal>
+  <!-- <modal bindmlattached='showImgCode' bindmlsure='bindTitleSure' bindmlcancel='bindCancel' bindmlclose='resetImgCode' maskClickClose='{{false}}' title=""  content="" mask="{{true}}" buttons="{{testButtons}}" type="title-input" wx:elif="{{modalType == 'title-input'}}">
+    <view class="box">
+      <view class="text-content">确定需要删除</view>
+      <view class="text-content">“客户最近资金紧张”标签吗?</view>
+      <view class="text-tip">提示：删除后，所有用户的该标签均会移除</view>
+    </view>
+  </modal> -->
+
+</view>
+<view wx:else>{{showText}}</view>

@@ -1,0 +1,2 @@
+<!--pages/examples/common/login/login.wxml-->
+<login login-type="{{loginType}}" bindsuccess='loginSuccess' bindcancel='loginCancel'></login>

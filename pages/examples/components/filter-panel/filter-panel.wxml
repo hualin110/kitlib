@@ -1,0 +1,6 @@
+<!--pages/examples/components/filter-panel/filter-panel.wxml-->
+<view>
+  <filter-panel category="wc_normal">
+    <pricegroup title="{{priceInfo.name}}" options="{{priceInfo.options}}" bindchange="groupChange" data-id="{{priceInfo.id}}" data-label="{{priceInfo.name}}"></pricegroup>
+  </filter-panel>
+</view>

@@ -1,0 +1,5 @@
+{
+  "usingComponents": {
+    "zone-tree":"/common/zone-tree/zone-tree"
+  }
+}

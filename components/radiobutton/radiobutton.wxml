@@ -1,0 +1,40 @@
+<!--components/radiobutton/radiobutton.wxml-->
+<wxs module='btnType' src='./../../wxs/btntype.wxs'></wxs>
+<view class='container'>
+  <view class='radio-wrapper tc selected' bindtap='onTap'>
+    <view wx:if='{{type==btnType.favour}}' class='favor icon-wrapper tc'>
+      <i wx:if='{{selected}}' class='icon iconfont icon-zan selected'></i>
+      <i wx:else class='icon iconfont icon-zan'></i>
+    </view>
+    <view wx:elif='{{type==btnType.collect}}' class='collect icon-wrapper tc'>
+      <i wx:if='{{selected}}' class='icon iconfont icon-shoucang1 selected'></i>
+      <i wx:else class='icon iconfont icon-shoucang1'></i>
+    </view>
+    <view wx:elif='{{type==btnType.collect1}}' class='collect1 icon-wrapper tc'>
+      <i wx:if='{{selected}}' class='icon iconfont icon-dianping'></i>
+      <i wx:else class='icon iconfont icon-guanzhu'></i>
+      <text class='ivm'></text>
+    </view>
+    <view wx:elif='{{type==btnType.agree}}' class='agree icon-wrapper tc'>
+      <view wx:if="{{selected}}" class="wrap selected">
+        <view wx:hidden="{{!selected}}" class="icon"></view>
+      </view>
+      <view wx:else class="wrap"></view>
+    </view>
+    <view wx:elif='{{type==btnType.agree1}}' class='agree1 icon-wrapper tc'>
+      <view wx:if="{{selected}}" class="wrap selected">
+        <view wx:hidden="{{!selected}}" class="icon"></view>
+      </view>
+      <view wx:else class="wrap"></view>
+    </view>
+    <view wx:elif='{{type==btnType.dianpu}}' class='dianpu icon-wrapper tc'>
+      <i wx:if='{{selected}}' class='icon iconfont icon-guanzhu-xuanzhong selected'></i>
+      <i wx:else class='icon iconfont icon-guanzhu'></i>
+      <text class='ivm'></text>
+    </view>
+    <view wx:if="{{!!text}}" class='label tc {{type}}'>
+      <text wx:if='{{!selected}}' class='label'>{{text}}</text>
+      <text wx:else class='label'>{{text}}</text>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,67 @@
+<!--components/range/range.wxml-->
+<block wx:if="{{category==='wc_special'}}">
+  <view class="rel range-ipt {{category}}">
+    <view class="title">自定义面积</view>
+    <view class="ipt-container">
+      <text class="ipt-placeholder">最低</text>
+      <input class="ipt" type="number" bindconfirm="done" model:value="{{min}}" bindblur="onMinChange" placeholder-style="text-align: start;"></input>
+      <text wx:if="{{unit}}" class="unit">{{unit}}</text>
+      <view class="ivm"></view>
+    </view>
+    <text class="line">—</text>
+    <view class="ipt-container">
+      <text class="ipt-placeholder">最高</text>
+      <input class="ipt" type="number" bindconfirm="done" model:value="{{max}}" bindblur="onMaxChange" placeholder-style="text-align: start;"></input>
+      <text wx:if="{{unit}}" class="unit">{{unit}}</text>
+      <view class="ivm"></view>
+    </view>
+    <view class="ivm"></view>
+  </view>
+</block>
+<block wx:elif="{{category==='new_special'}}">
+  <view class="rel range-ipt {{category}}">
+    <view class="title">自定义价格</view>
+    <view class="ipt-container">
+      <input placeholder="最低总价" class="ipt" type="number" bindconfirm="done" model:value="{{min}}" bindblur="onMinChange" placeholder-style="text-align: start;"></input>
+      <view class="ivm"></view>
+    </view>
+    <text class="line">—</text>
+    <view class="ipt-container">
+      <input placeholder="最高总价" class="ipt" type="number" bindconfirm="done" model:value="{{max}}" bindblur="onMaxChange" placeholder-style="text-align: start;"></input>
+      <view class="ivm"></view>
+    </view>
+    <view class="ivm"></view>
+  </view>
+</block>
+<block wx:elif="{{category==='normal'}}">
+  <view class="rel range-ipt {{category}}">
+    <view class="title dib">自定义</view>
+    <view class="ipt-container">
+      <input class="ipt" type="number" bindconfirm="done" model:value="{{min}}" bindblur="onMinChange" placeholder-style="text-align: start;"></input>
+      <text wx:if="{{unit}}" class="unit">{{unit}}</text>
+      <view class="ivm"></view>
+    </view>
+    <text class="line">—</text>
+    <view class="ipt-container">
+      <input class="ipt" type="number" bindconfirm="done" model:value="{{max}}" bindblur="onMaxChange" placeholder-style="text-align: start;"></input>
+      <text wx:if="{{unit}}" class="unit">{{unit}}</text>
+      <view class="ivm"></view>
+    </view>
+    <view class="ivm"></view>
+  </view>
+</block>
+<block wx:elif="{{category==='price'}}">
+  <view class="rel range-ipt {{category}}">
+    <view class="title dib">自定义</view>
+    <view class="ipt-container grey">
+      <input type="number" class="ipt min" bindconfirm="confirm" placeholder="最小值" model:value="{{min}}" bindblur="onMinChange"></input>
+    </view>
+    <text>——</text>
+    <view class="ipt-container grey">
+      <input type="number" class="ipt max" bindconfirm="confirm" placeholder="最大值" model:value="{{max}}" bindblur="onMaxChange"></input>
+    </view>
+    <text wx:if="{{unit}}">{{unit}}</text>
+    <view class="ivm"></view>
+  </view>
+</block>
+

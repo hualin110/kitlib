@@ -1,0 +1,21 @@
+<!-- <subscribe template-ids="{{tempIds}}" openid="{{openid}}" app-name="WeChat_Card" bindsuccess="loadSuccess" bindfail="loadFail" bindcomplete="loadComplete" ext-wrapper="subscribe">
+  <view class="btn"> 同意推荐 </view>
+</subscribe> -->
+
+<view class="title">
+  无ui样式subscribe组件，可以通过组件内slot插槽放入元素
+</view>
+
+<subscribe template-ids="{{tempIds}}" openid="{{openid}}" app-name="{{appname}}" bindsuccess="loadSuccess"
+  bindfail="loadFail" bindcomplete="loadComplete" ext-wrapper="subscribe">
+  <view class="subscribe-content">
+    <view class="subscribe-text">
+      <view><i class="icon iconfont icon-tuijian"></i></view>
+      <view class="subscribe-title">
+        <view class="subscribe-btn">
+          同意推荐
+        </view>
+      </view>
+    </view>
+  </view>
+</subscribe>

@@ -1,0 +1,7 @@
+{
+  "component": true,
+  "usingComponents": {
+    "wxlogin": "./../wxlogin/wxlogin",
+    "mynavigator": "./../../components/mynavigator/mynavigator"
+  }
+}

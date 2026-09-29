@@ -1,0 +1,13 @@
+.image-btn{
+  width: 150rpx;
+  margin: 30rpx auto;
+  line-height: 60rpx;
+  opacity: 0.85;
+  text-align: center;
+  background: #FFFFFF;
+  border: 1rpx solid #eee;
+  border-radius: 2px;
+}
+.detail-save-ljgpic {
+  background: #000;
+}

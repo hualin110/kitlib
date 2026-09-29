@@ -1,0 +1,11 @@
+/* pages/examples/tel/tel.wxss */
+.box{
+  width: 60%;
+  border-radius: 8rpx;
+  color: #ffffff;
+  text-align: center;
+  line-height: 80rpx;
+  background: #f00;
+  height: 80rpx;
+  margin: 100rpx auto;
+}

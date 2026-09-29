@@ -1,0 +1,9 @@
+<copy content="{{content}}" bindsuccess="loadSuccess" bindfail="loadFail" bindcomplete="loadComplete"  type="zfzhushouCopy"></copy>
+<copy content="{{content}}" bindsuccess="loadSuccess" bindfail="loadFail" bindcomplete="loadComplete"  type="tenyunCopy"></copy>
+<copy content="{{content}}" bindsuccess="loadSuccess" bindfail="loadFail" bindcomplete="loadComplete"  type="CguanjiaCopy"></copy>
+<copy content="{{content}}" bindsuccess="loadSuccess" bindfail="loadFail" bindcomplete="loadComplete"  type="lijiageCopy"></copy>
+<copy content="{{content}}" bindsuccess="loadSuccess" bindfail="loadFail" bindcomplete="loadComplete">
+	<view>
+		自定义样式： 复制房源信息
+	</view>
+</copy>

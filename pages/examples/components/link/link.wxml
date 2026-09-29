@@ -1,0 +1,5 @@
+<!--pages/examples/link/link.wxml-->
+
+<view class='linkbtn' data-text='{{showText}}'>
+  <link text="点击跳转链接https://www.baidu.com"></link>
+</view>

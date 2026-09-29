@@ -1,0 +1,4 @@
+<!--common/formreport/formreport.wxml-->
+<view mut-bind:tap="submitHandler" class='submit-btn' hover-class='none'>
+  <slot></slot>
+</view>

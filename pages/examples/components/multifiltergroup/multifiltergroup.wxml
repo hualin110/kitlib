@@ -1,0 +1,14 @@
+<!--pages/examples/multifiltergroup/multifiltergroup.wxml-->
+<view wx:for="{{list}}" wx:for-item="listitem" wx:key="type">
+  <view class='tips'> category={{listitem.type}} </view>
+  <block wx:key="id" wx:for="{{otherInfo}}" wx:for-item="gItem">
+
+  <multifiltergroup category="{{listitem.type}}" selectedValue="{{gItem.selected}}" title="{{gItem.name}}" options="{{gItem.options}}"  bindchange="groupChange"></multifiltergroup>
+  
+</block>
+</view>
+
+<view class="btn-container">
+  <view class="reset-btn" bindtap="moreResetTap">重置</view>
+  <view class="sure-btn" bindtap="moreSureTap">确定</view>
+</view>

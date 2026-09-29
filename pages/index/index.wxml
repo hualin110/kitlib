@@ -1,0 +1,13 @@
+<!--index.wxml-->
+<view class='box'>
+  <view wx:for="{{list}}" wx:key="id">
+    <droplist label="{{item.name}}" icon="{{item.icon}}" selected="{{item.open}}" bindchange="change">
+      <view class='select-list'>
+        <navigator url="../examples/components/{{item}}/{{item}}" class='select-item' wx:for="{{item.pages}}" wx:key="id" data-value="{{item.id}}">
+                <view>{{item}}</view>
+          <!-- <i class='right-arrow'></i>         -->
+        </navigator>
+      </view>
+    </droplist>
+  </view>
+</view>

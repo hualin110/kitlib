@@ -1,0 +1,29 @@
+<!--components/tab/tab.wxml-->
+<view class="ext-wrapper {{category}}">
+  <scroll-view class='tab-wrapper' scroll-x>
+    <view class="tabs">
+      <view wx:for="{{options}}" wx:key="value" data-value="{{item.value}}" data-id="{{item.id}}" bindtap="onItemTap" class="{{item.selected?'tab active':'tab'}}" data-index="{{index}}" data-title="{{item.label}}">
+        <view wx:if="{{item.icon}}" class="iconbox">
+          <i class="icon iconfont {{item.icon}}"></i>
+        </view>
+        <block wx:if="{{ category == 'backdrop' }}">
+          <view wx:if="{{item.img}}" class="item-img-box">
+            <image wx:if="{{item.selected}}" class="tab-item-bg" src="{{item.xzimg}}" alt=""></image>
+            <image wx:else class="tab-item-bg" src="{{item.img}}" alt=""></image>
+          </view>
+        </block>
+        <text class="tab-item-label">{{item.label}}</text>
+      </view>
+    </view>
+  </scroll-view>
+  <view class="tab-body">
+    <block wx:if="{{!mold}}" wx:for="{{options}}" wx:key="value">
+      <view style="display:{{item.selected?'block':'none'}}">
+        <slot name="{{item.id}}"></slot>
+      </view>
+    </block>
+    <view wx:if="{{mold}}" >
+        <slot></slot>
+    </view>
+  </view>
+</view>

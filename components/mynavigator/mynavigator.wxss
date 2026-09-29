@@ -1,0 +1,6 @@
+/* components/mynavigator/mynavigator.wxss */
+.block{
+  display: block;
+  text-align: inherit;
+  line-height: inherit;
+}

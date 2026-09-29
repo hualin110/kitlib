@@ -1,0 +1,116 @@
+/* components/select/select.wxss */
+@import "../../styles/icon.wxss";
+
+.select{
+  width: 100%;
+  height: 88rpx;
+  position: relative;
+}
+.select-list{
+  width: 100%;
+  max-height: 480rpx;
+  background: #FFFFFF;
+  position: absolute;
+  top: 96rpx;
+  z-index: 9999;
+  box-shadow: 0 0 8rpx 0 rgba(0,0,0,0.08);
+}
+.select-value{
+  width: 100%;
+  font-family: PingFangSC-Medium;
+  font-size: 34rpx;
+  line-height: 96rpx;
+  color: #EEEEEE;
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+.gray{
+  color: #EEEEEE;
+}
+.black{
+  color: #333333;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin-right: 40rpx;
+}
+
+.selected{
+  background: #EEEEEE;
+}
+.icon{
+  position: absolute;
+  right: 0;
+  width: 14rpx;
+  height: 14rpx;
+  color: #B0B0B0;
+}
+.select-item{
+  width: 100%;
+  height: 88rpx;
+  font-size: 30rpx;
+  line-height: 88rpx;
+  text-indent: 26rpx;
+  color: #333333;
+  margin: 0 auto;
+}
+.select-item-txt{
+  height: 86rpx;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin: 0 auto;
+  border-bottom: 2rpx solid #EEEEEE;
+}
+.top-arrow {
+  display: inline-block;
+  width: 14rpx;
+  height: 14rpx;
+  margin: auto 0;
+  border-top: 2rpx solid #B0B0B0;
+  border-right: 2rpx solid #B0B0B0;
+  transform: rotate(-45deg);
+}
+.shadow-box{
+  position: fixed;
+  top: -88rpx;
+  left: 0;
+  right: 0;
+  z-index: 999;
+}
+.rotate-up{
+  transform: rotate(-45deg);
+  transition-duration:0.3s;
+}
+.rotate-down{
+  transform: rotate(135deg);
+  transition-duration:0.3s;
+}
+
+.juggle.select {
+  width: 100%;
+  height: 112rpx;
+  position: static;
+}
+.juggle .select-value {
+  line-height: 112rpx;
+  font-size: 30rpx;
+}
+.juggle .select-list {
+  width: 686rpx;
+  box-shadow: 0 0 16rpx 0 rgba(0,0,0,0.15);
+  border-radius: 8rpx;
+  position: absolute;
+  top: 120rpx;
+  right: 0;
+}
+.juggle .select-list .select-item {
+  width: 100%;
+}
+.juggle .top-arrow{
+  transform: rotate(45deg);
+  width: 16rpx;
+  height: 16rpx;
+  top: 38rpx;
+}

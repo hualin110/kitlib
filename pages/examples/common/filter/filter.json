@@ -1,0 +1,6 @@
+{
+  "usingComponents": {
+    "filter":"/common/filter/filter",
+    "zone-tree":"/common/zone-tree/zone-tree"
+  }
+}

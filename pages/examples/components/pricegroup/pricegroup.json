@@ -1,0 +1,5 @@
+{
+  "usingComponents": {
+    "pricegroup":"/components/pricegroup/pricegroup"
+  }
+}

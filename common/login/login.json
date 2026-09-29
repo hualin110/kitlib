@@ -1,0 +1,10 @@
+{
+  "component": true,
+  "usingComponents": {
+    "modal": "../../components/modal/modal",
+    "mynavigator": "../../components/mynavigator/mynavigator",
+    "wxlogin":"../wxlogin/wxlogin",
+    "verilogin":"../verilogin/verilogin",
+    "radiobutton":"../../components/radiobutton/radiobutton"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "usingComponents": {
+    "droplist":"/components/droplist/droplist"
+  }
+}

@@ -1,0 +1,32 @@
+<!--components/filter-panel/filter-panel.wxml-->
+<wxs module="actionBtn">
+  var FORM_BTN_CANCEL = 1;
+  var FORM_BTN_SURE = 2;
+  var FORM_BTN_RESET = 3;
+  module.exports = {
+    FORM_BTN_CANCEL: FORM_BTN_CANCEL,
+    FORM_BTN_SURE: FORM_BTN_SURE,
+    FORM_BTN_RESET: FORM_BTN_RESET
+  }
+</wxs>
+<view class="container">
+  <view class="mask" wx:if="{{mask}}" hidden="{{!visible}}" bind:tap="maskClickHandler"></view>
+  <view class="main {{category}}">
+    <view class="content">
+      <slot></slot>
+    </view>
+    <view wx:if="{{buttons.length}}" class="btn-container">
+      <block wx:for="{{buttons}}" wx:key="type">
+        <block wx:if="{{item.type===actionBtn.FORM_BTN_CANCEL}}">
+          <button class="btn cancel-btn" bind:tap="cancelHandler">{{item.text}}</button>
+        </block>
+        <block wx:elif="{{item.type===actionBtn.FORM_BTN_SURE}}">
+          <button class="btn sure-btn" bind:tap="sureHandler">{{item.text}}</button>
+        </block>
+        <block wx:elif="{{item.type===actionBtn.FORM_BTN_RESET}}">
+          <button class="btn reset-btn" bind:tap="resetHandler">{{item.text}}</button>
+        </block>
+      </block>
+    </view>
+  </view>
+</view>

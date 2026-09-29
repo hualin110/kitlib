@@ -1,0 +1,5 @@
+{
+  "usingComponents": {
+    "tel":"/components/tel/tel"
+  }
+}

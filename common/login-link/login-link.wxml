@@ -1,0 +1,25 @@
+<!--common/login-link/login-link.wxml-->
+<wxs module="loginMode">
+  var LOGIN_MODE_AUTHORIZE = "authorize";
+  var LOGIN_MODE_LOGINPAGE = "loginpage";
+  function encodeUrlComponent(url) {
+    return encodeURIComponent(url);
+  }
+  module.exports = {
+    LOGIN_MODE_AUTHORIZE: LOGIN_MODE_AUTHORIZE,
+    LOGIN_MODE_LOGINPAGE: LOGIN_MODE_LOGINPAGE,
+    encodeUrlComponent: encodeUrlComponent
+  }
+</wxs>
+<mynavigator wx:if="{{logined}}" url="{{url}}" open-type="navigate" data-title="{{dataTitle}}" data-index="{{dataIndex}}">
+  <slot></slot>
+</mynavigator>
+<block wx:else>
+  <wxlogin wx:if="{{mode===loginMode.LOGIN_MODE_AUTHORIZE}}" btnstyle="link-btn" bindsuccess="loginComplete" bindfail="loginFail">
+    <slot></slot>
+  </wxlogin>
+  <!--
+    LOGIN_MODE_LOGINPAGE 分支原本跳转到内部 passport 页面，开源版已移除。
+    如需使用，请在使用方自行实现登录页并通过 bindLoginTap 监听 wxlogin 事件。
+  -->
+</block>

@@ -1,0 +1,30 @@
+<!--pages/examples/radiobutton/radiobutton.wxml-->
+<view class='radiobutton' bindtap='clickZanRadiotn'>
+  <view class='tips'>type="favour"</view>
+  <radiobutton type="favour" selected="{{isZanSelected}}" label="点赞" selectedLabel="已赞" bindselect=""></radiobutton>
+</view>
+
+<view class='radiobutton' bindtap='clickScRadiotn'>
+  <view class='tips'>type="collect"</view>
+  <radiobutton type="collect" selected="{{isScSelected}}" label="收藏按钮" selectedLabel="已收藏" bindselect=""></radiobutton>
+</view>
+
+<view class='radiobutton' bindtap='clickRadiotn'>
+  <view class='tips'>type="collect1"</view>
+  <radiobutton type="collect1" selected="{{isSelected}}" label="关注按钮" selectedLabel="已关注" bindselect=""></radiobutton>
+</view>
+
+<view class='radiobutton' bindtap='clickGzRadiotn'>
+  <view class='tips'>type="dianpu"</view>
+  <radiobutton type="dianpu" selected="{{isGzSelected}}" label="关注" selectedLabel="已关注" bindselect=""></radiobutton>
+</view>
+
+<view class='radiobutton' bindtap='clickAgRadiotn'>
+  <view class='tips'>type="agree"</view>
+  <radiobutton type="agree" selected="{{isAgSelected}}" bindselect=""></radiobutton>
+</view>
+
+<view class='radiobutton' bindtap='clickAg1Radiotn'>
+  <view class='tips'>type="agree1"</view>
+  <radiobutton type="agree1" selected="{{isAg1Selected}}" bindselect=""></radiobutton>
+</view>

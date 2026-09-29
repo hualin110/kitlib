@@ -1,0 +1,20 @@
+// wxs/const.wxs
+// 页面路由 ID + 平台标识。
+// 在 WXML 中通过 <wxs src="./const.wxs" module="const"/> 引用。
+//
+// 注意：wxs 不能 require JS 模块，本文件必须保持纯函数 + 常量映射。
+
+// 列表页路由 ID（业务方可能用作跳转目标 / 枚举）
+var PAGE_XINFANG_LIST = 10;
+var PAGE_ERSHOUFANG_LIST = 20;
+var PAGE_ZUFANG_LIST = 30;
+
+// 当前平台标识（用于订阅消息、按平台区分上报等场景）
+var CUR_PLATFORM = 'WeChat';
+
+module.exports = {
+  PAGE_XINFANG_LIST: PAGE_XINFANG_LIST,
+  PAGE_ERSHOUFANG_LIST: PAGE_ERSHOUFANG_LIST,
+  PAGE_ZUFANG_LIST: PAGE_ZUFANG_LIST,
+  CUR_PLATFORM: CUR_PLATFORM
+};

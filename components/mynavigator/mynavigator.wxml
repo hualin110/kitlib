@@ -1,0 +1,14 @@
+<!--components/mynavigator/mynavigator.wxml-->
+<navigator wx:if="{{url}}" url="{{url}}" open-type="{{openType}}" target="{{target}}" bindsuccess="gotoMiniProgramSuccess" bindfail="gotoMiniProgramFail" app-id="{{appId}}" path="{{path}}" extra-data="{{extraData}}" version="{{version}}">
+  <formreport wx:if="{{reportEnabled}}">
+    <view class='block' bindtap="goto" data-title="{{title}}" data-index="{{index}}">
+      <slot></slot>
+    </view>
+  </formreport>
+  <view wx:else bindtap="goto" data-title="{{title}}" data-index="{{index}}">
+    <slot></slot>
+  </view>
+</navigator>
+<view wx:else bindtap="goto" data-title="{{title}}" data-index="{{index}}">
+  <slot></slot>
+</view>

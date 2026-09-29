@@ -1,0 +1,9 @@
+<!--common/filter-panel/filter-panel.wxml-->
+<filter-panel category="{{category}}" visible="{{visible}}" buttons="{{buttons}}" bindmlreset="onResetTap" bindmlsure="onSureTap" bindmlclose="onCloseTap">
+  <scroll-view class="group-scroll" scroll-y="{{true}}" enable-passive="{{true}}">
+    <block wx:for="{{groupConfig}}" wx:key="id">
+      <muti-selectable category="{{category}}" wx:if="{{item.multi}}" title="{{item.name}}" options="{{item.options}}" bindchange="groupChange" data-id="{{item.id}}" data-label="{{item.name}}"></muti-selectable>
+      <selectable wx:else category="{{category}}" title="{{item.name}}" options="{{item.options}}" bindchange="groupChange" data-id="{{item.id}}" data-label="{{item.name}}"></selectable>
+    </block>
+  </scroll-view>
+</filter-panel>

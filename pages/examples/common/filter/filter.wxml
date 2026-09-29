@@ -1,0 +1,4 @@
+<!--pages/examples/common/filter/filter.wxml-->
+<filter category="cm_normal" source='xinfang' config="{{config}}" query="{{query}}" bindmlsure="onSureTap">
+</filter>
+<filter category="wc_normal" source='ershoufang' config="{{config1}}" query="{{query}}"></filter>

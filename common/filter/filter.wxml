@@ -1,0 +1,34 @@
+<!--common/filter/filter.wxml-->
+<wxs module="groupType">
+  var AREA_SELECT = 1;
+  var PRICE_SELECT = 2;
+  var RENT_SELECT = 2;
+  var TYPE_SELECT = 3;
+  var MORE_SELECT = 4;
+  var ORDER_SELECT = 5;
+  var EXPERT_SELECT = 6;
+  module.exports = {
+    AREA_SELECT: AREA_SELECT,
+    PRICE_SELECT: PRICE_SELECT,
+    RENT_SELECT: RENT_SELECT,
+    TYPE_SELECT: TYPE_SELECT,
+    MORE_SELECT: MORE_SELECT,
+    ORDER_SELECT: ORDER_SELECT,
+    EXPERT_SELECT: EXPERT_SELECT
+  }
+</wxs>
+<view class="filter-wrapper">
+  <filter-result category="{{category}}" filter-config="{{filterConfig}}" bindchange="onTabChange"></filter-result>
+  <view wx:for="{{filterConfig}}" wx:key="id">
+    <view hidden="{{!item.selected}}" bindmlreset="onResetTap" bindmlsure="onSureTap" bindmlclose="onCloseTap">
+      <zone-tree wx:if="{{item.id===groupType.AREA_SELECT}}" category="{{category}}" source="{{source}}" content-types="{{item.fieldId}}" query="{{query}}" data-id="{{item.id}}" buttons="{{item.buttons}}" visible="{{item.selected}}"></zone-tree>
+      <filter-panel wx:elif="{{item.id===groupType.PRICE_SELECT}}" generic:selectable="pricegroup" category="{{category}}" source="{{source}}" data-id="{{item.id}}" keywords="{{item.fieldId}}" query="{{query}}" visible="{{item.selected}}" buttons="{{item.buttons}}"></filter-panel>
+      <filter-panel wx:elif="{{item.id===groupType.TYPE_SELECT}}" generic:muti-selectable="typegroup" category="{{category}}" source="{{source}}" data-id="{{item.id}}" keywords="{{item.fieldId}}" query="{{query}}" visible="{{item.selected}}" buttons="{{item.buttons}}"></filter-panel>
+      <filter-panel wx:elif="{{item.id===groupType.ORDER_SELECT}}" generic:selectable="ordergroup" category="{{category}}" source="{{source}}" data-id="{{item.id}}" keywords="{{item.fieldId}}" query="{{query}}" buttons="{{item.buttons}}" visible="{{item.selected}}"></filter-panel>
+      <filter-panel wx:else category="{{category}}" source="{{source}}" data-id="{{item.id}}" keywords="{{item.fieldId}}" query="{{query}}" visible="{{item.selected}}" buttons="{{item.buttons}}"></filter-panel>
+    </view>
+  </view>
+  <view class="content">
+    <slot></slot>
+  </view>
+</view>

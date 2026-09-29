@@ -1,0 +1,5 @@
+{
+  "usingComponents": {
+    "filter-panel": "/common/filter-panel/filter-panel"
+  }
+}

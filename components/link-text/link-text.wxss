@@ -1,0 +1,17 @@
+/* components/link-text/link-text.wxss */
+@import "../../styles/common.wxss"; 
+@import "../../styles/global.wxss"; 
+.link-container .privacy{
+  margin:0 32rpx;
+  padding:24rpx 0 32rpx;
+}
+
+.link-container view.privacy-txt{
+  font-size: 24rpx;
+  color: #333;
+  vertical-align: middle;
+}
+
+.link-container .privacy-link{
+  color: #0076FF;
+}

@@ -1,0 +1,5 @@
+{
+  "usingComponents": {
+    "radiobutton":"/components/radiobutton/radiobutton"
+  }
+}

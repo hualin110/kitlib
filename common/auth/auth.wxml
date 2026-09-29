@@ -1,0 +1,23 @@
+<!--common/auth/auth.wxml-->
+<view class='auth-wrapper' wx:if="{{ready&&!authorized}}">
+  <view class="mask" bindtap="close"></view>
+  <view>
+    <view class="wechat-login">
+      <view class="close-btn" bindtap="close">
+        <i class="iconfont icon-guanbi"></i>
+      </view>
+      <view class="wechat-content">
+        <view class="caption-title">
+          <view class="line dib"></view>
+          <text class="caption-label dib">请先授权</text>
+          <view class="line dib"></view>
+        </view>
+        <button class="login-btn" bindtap="getUserProfile">
+          <i class="iconfont icon-weixin wechat-icon"></i>
+          <text>获取微信授权</text>
+          <text class="ivm"></text>
+        </button>
+      </view>
+    </view>
+  </view>
+</view>

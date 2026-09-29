@@ -1,0 +1,7 @@
+{
+  "usingComponents": {
+    "filter-panel":"/components/filter-panel/filter-panel",
+    "pricegroup":"/components/pricegroup/pricegroup",
+    "typegroup":"/components/typegroup/typegroup"
+  }
+}

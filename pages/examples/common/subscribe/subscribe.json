@@ -1,0 +1,5 @@
+{
+  "usingComponents": {
+    "subscribe": "/common/subscribe/subscribe"
+  }
+}

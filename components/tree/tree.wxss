@@ -1,0 +1,52 @@
+/* components/tree/tree.wxss */
+.container {
+  display: flex;
+  display: -webkit-flex;
+  height: 100%;
+}
+
+.group-col{
+  background-color: #fff;
+}
+
+.group-col:first-child {
+  background-color: #F2F2F2;
+}
+
+.group-col {
+  flex: 1;
+  /* border-left: 1rpx solid #eee; */
+  border-right: 1rpx solid #eee;
+  height: 100%;
+}
+
+.group-col.widthfix:first-child {
+  flex: none;
+  width: 250rpx;
+}
+
+.group-scroll {
+  height: 100%;
+}
+
+.col-item {
+  line-height: 88rpx;
+  font-size: 28rpx;
+  color: #2A2A2A;
+  text-align: center;
+  border-bottom: 1rpx solid #eee;
+  position: relative;
+}
+
+.col-item.active {
+  background-color: #fff;
+  color: #E2594A;
+}
+
+/*找房助手默认样式*/
+.cm_normal.container,.wc_normal.container{
+  height: 716rpx;
+}
+.cm_normal .col-item.active{
+  color:#edb50c;
+}

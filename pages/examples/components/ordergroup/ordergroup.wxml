@@ -1,0 +1,21 @@
+<!--pages/examples/ordergroup/ordergroup.wxml-->
+<view class='main'>
+  <view class='box'>
+    <view class='tips'>cateory={{specialOrderInfo.category}}</view>
+    <view class='default-popup {{specialOrderInfo.category}}'>
+      <ordergroup category="{{specialOrderInfo.category}}" selectedValue="{{specialOrderInfo.selected}}" options="{{specialOrderInfo.options}}" bindchange="groupChange"></ordergroup>
+    </view>
+  </view>
+  <view class='box'>
+    <view class='tips'>cateory={{szSpecialOrderInfo.category}}</view>
+    <view class='default-popup {{szSpecialOrderInfo.category}}'>
+      <ordergroup category="{{szSpecialOrderInfo.category}}" selectedValue="{{szSpecialOrderInfo.selected}}" options="{{szSpecialOrderInfo.options}}" bindchange="groupChange"></ordergroup>
+    </view>
+  </view>
+  <view class='box' wx:for="{{list}}" wx:for-item="listitem" wx:key="type">
+    <view class='tips'>cateory={{listitem.type}}</view>
+    <view class='default-popup {{listitem.type}}'>
+      <ordergroup category="{{listitem.type}}" selectedValue="{{orderInfo.selected}}" options="{{orderInfo.options}}" bindchange="groupChange"></ordergroup>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,6 @@
+<!--pages/examples/actionsheet/actionsheet.wxml-->
+<button bindtap="showAction">显示海报选项菜单</button>
+<actionsheet wx:if="{{actionShow}}" demoStyle="rowStyle" category="poster" title="{{data.title}}" buttons="{{data.buttons}}" options="{{data.options}}" bindmlsure="sureHandler" bindmlcancel="cancelHandler" bindmlclose="closeHandler" bindchange="changeHandler" maskClickClose="{{true}}"></actionsheet>
+
+<button bindtap="showAction2">显示自定义多图海报选项菜单</button>
+<actionsheet wx:if="{{actionShow2}}" demoStyle="colStyle" seat="60" category="poster" title="{{data.title}}" buttons="{{data.buttons}}" options="{{data.options}}" bindmlsure="sureHandler" bindmlcancel="cancelHandler" bindmlclose="closeHandler2" bindchange="changeHandler" maskClickClose="{{true}}"></actionsheet>

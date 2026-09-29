@@ -1,0 +1,6 @@
+<!--pages/examples/common/qrcode/qrcode.wxml-->
+<view>
+  <qrcode wechatId="{{wechatId}}" qrcode="{{qrcode}}">
+    <button>微信二維碼</button>
+  </qrcode>
+</view>

@@ -1,0 +1,19 @@
+<!--components/appcode/appcode.wxml-->
+<view wx:if="{{show}}" class="container">
+  <view>
+    <block wx:if="{{logo}}">
+      <image class="logo" src="{{logo}}"></image>
+    </block>
+    <view wx:else class="logo logo-fallback">K</view>
+  </view>
+  <view class="middle-txt">
+    <view class="title">{{title}}</view>
+    <view class="sub-title">{{desc}}</view>
+  </view>
+  <mynavigator url="{{navigateUrl}}" open-type="{{openType}}" data-title="{{btnTxt}}" data-index="">
+    <view class="open-btn">{{btnTxt}}</view>
+  </mynavigator>
+  <view class="close-btn" bindtap="hide">
+    <i class="iconfont icon-guanbi"></i>
+  </view>
+</view>

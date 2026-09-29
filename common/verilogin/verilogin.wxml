@@ -1,0 +1,29 @@
+<!--common/verilogin/verilogin.wxml-->
+<view class='"loginContainer quickLogin'>
+  <view class='loginBox'>
+    <view class='delBtn' bindtap='backToLogin'>
+      <i class='icon iconfont icon-tianjia'></i>
+    </view>
+    <text class='title'>手机快捷登录</text>
+    <view class='mobile'>
+      <view class='telephone'>
+        <input type="number" maxlength="11" placeholder="请输入手机号" value="{{phone}}" bindinput='bindInput'></input>
+      </view>
+      <view class='getveri'>
+        <text bindtap='getVerification'>{{text}}</text>
+      </view>
+    </view>
+    <view class="verification">
+      <input type="number" placeholder="请输入验证码" value="{{passward}}" bindinput='bindPasswordInput' maxlength='{{6}}'></input>
+    </view>
+    <text class="{{!clickable?'loginBtn unclickable':'loginBtn'}}" bindtap="quickLogin">登录</text>
+  </view>
+  <modal wx:if='{{showImageCode}}' bindmlattached='showImgCode' bindmlsure='verifyImgCode' bindmlcancel='resetImgCode' bindmlclose='resetImgCode' maskClickClose='{{false}}'>
+    <view class='imgcode-wrapper'>
+      <view class='img-code' bindtap='showImgCode'>
+        <image class='code' src='{{imageCode||""}}'></image>
+      </view>
+      <input class='ipt' placeholder-class='ipt-placeholder' placeholder='请输入图形验证码' bindinput='iptCodeChange'></input>
+    </view>
+  </modal>
+</view>

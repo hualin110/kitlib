@@ -1,0 +1,40 @@
+<!--components/actionsheet/actionsheet.wxml-->
+<view class="mask" wx:if='mask' bindtap='maskClickHandler'></view>
+<view class="container {{category}}" wx:if="{{demoStyle == 'rowStyle'}}">
+  <view wx:if='{{title}}' class='title'>{{title}}</view>
+  <view class="content">
+    <scroll-view class="scroll-area" scroll-x='{{type=="horizontal"}}' scroll-y='{{type!="horizontal"}}'>
+      <view class="scroll-content">
+        <view wx:for='{{options}}' wx:key='id' class="item-container" bindtap="onItemTap" data-id="{{item.id}}" data-value="{{item.value}}" data-title="{{item.label}}" data-index="{{item.id}}">
+          <image wx:if='{{item.img}}' class='item-image' src='{{item.img}}'></image>
+          <view class='item-title'> 
+            <text>{{item.title}}</text> 
+          </view> 
+        </view>
+      </view>
+    </scroll-view>
+    <view wx:if="{{category=='poster'}}" class="tips tc">温馨提醒:上面的房源图和户型图只是样式预览图,并非该房源的真实图片</view>
+    <view wx:if="{{category=='poster'}}" class="line"></view>
+  </view>
+  <view class='btn-container'>
+    <block wx:for='{{buttons}}' wx:key='type'>
+      <view wx:if='{{item.type===1}}' class='cancel' hover-class='btn-hover' bindtap='cancelHandler'>{{item.text}}</view>
+      <view wx:if='{{item.type===2}}' class='sure' hover-class='btn-hover' bindtap='sureHandler'>{{item.text}}</view>
+      <view wx:if='{{index!=buttons.length-1}}' class='split'></view>
+    </block>
+  </view>
+</view>
+<view class="col-style-container container {{category}}" wx:if="{{demoStyle == 'colStyle'}}" style="bottom:{{seat}}rpx">
+  <!-- <view wx:if='{{title}}' class='title'>{{title}}</view> -->
+  <view class="content">
+    <scroll-view class="scroll-area" scroll-y='true'>
+      <view class="scroll-content">
+        <view wx:for='{{options}}' wx:key='id' class="item-container {{item.selected? 'selected' : ''}}" bindtap="onItemTap" data-id="{{item.id}}" data-value="{{item.value}}" data-title="{{item.label}}" data-index="{{item.id}}">
+          <image wx:if='{{item.img}}' class='item-image' src='{{item.img}}' mode="{{mode}}"></image>
+          <view class="item-txt">{{item.title}}</view>
+        </view>
+      </view>
+    </scroll-view>
+  </view>
+</view>
+

@@ -1,0 +1,8 @@
+{
+	"navigationBarTitleText": "登录",
+	"navigationBarBackgroundColor": "#fff",
+	"navigationBarTextStyle": "black",
+  "usingComponents": {
+    "login": "/common/login/login"
+  }
+}

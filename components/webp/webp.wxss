@@ -1,0 +1,7 @@
+/* components/webp/webp.wxss */
+.avatar{
+  width: 40rpx;
+  height: 40rpx;
+  border-radius: 50%;
+  border:2px solid #F6F5F7;
+}

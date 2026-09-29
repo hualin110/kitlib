@@ -1,0 +1,58 @@
+<!--components/modal/modal.wxml-->
+<view class="module-modal {{type}}" catchtap="maskClickHandler" catchtouchmove="stopPageScroll">
+  <view wx:if="{{mask}}" class='mask' bindtap='maskClickHandler'></view>
+  <view class="modal-bg">
+    <view class="modal-box" catchtap="bindToast">
+      <view class='close' bindtap='closeHandler'></view>
+      <view class="title" wx:if="{{type == 'title-input' && title}}">
+        <text class="symbol">* </text>
+        <text>{{title}}</text>
+      </view>
+      <view class="title" wx:elif='{{title}}'>{{title}}</view>
+      <view class="content {{title?'':'no-title'}}" wx:if="{{content}}">
+        {{content}}
+      </view>
+      <view class="content {{title?'':'no-title'}}" wx:else>
+        <slot></slot>
+      </view>
+      <view class="button">
+        <block wx:for='{{buttons}}' wx:key='type'>
+          <block wx:if='{{item.type===1}}'>
+            <block wx:if="{{item.custom}}">
+              <slot name="cancel"></slot>
+            </block>
+            <block wx:else>
+              <view class="modal-btn-box modal-btn-close" hover-class='btn-hover' bindtap="cancelHandler">
+                <text wx:if="{{item.text}}">{{item.text}}</text>
+                <slot name="cancel"></slot>
+              </view>
+            </block>
+          </block>
+          <block wx:elif='{{item.type===2}}'>
+            <block wx:if="{{item.custom}}">
+              <slot name="sure"></slot>
+            </block>
+            <block wx:else>
+              <view class="modal-btn-box modal-btn-sure" hover-class='btn-hover' bindtap="sureHandler">
+                <text wx:if="{{item.text}}">{{item.text}}</text>
+                <slot name="sure"></slot>
+              </view>
+            </block>
+          </block>
+          <block wx:elif='{{item.type===3}}'>
+            <block wx:if="{{item.custom}}">
+              <slot name="reset"></slot>
+            </block>
+            <block wx:else>
+              <view class="modal-btn-box modal-btn-reset" hover-class='btn-hover' bindtap="resetHandler">
+                <text wx:if="{{item.text}}">{{item.text}}</text>
+                <slot name="reset"></slot>
+              </view>
+            </block>
+          </block>
+          <view wx:if='{{index!=buttons.length-1}}' class='split'></view>
+        </block>
+      </view>
+    </view>
+  </view>
+</view>

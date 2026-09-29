@@ -1,0 +1,9 @@
+/* pages/examples/typegroup/typegroup.wxss */
+.tips{
+  height: 30rpx;
+  padding:0 20rpx;
+  color: #333;
+  line-height: 30rpx;
+  font-size: 24rpx;
+  margin-bottom: 30rpx;
+}

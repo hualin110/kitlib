@@ -1,0 +1,6 @@
+/* components/saveimage/saveimage.wxss */
+.img{
+  width: 430rpx;
+  height: 430rpx;
+  /* border: 1rpx solid #900; */
+}

@@ -1,0 +1,16 @@
+<!--pages/examples/filter-result/filter-result.wxml-->
+<view class="ul">
+  <view class="li">
+    <view class="type">type=wc_normal</view>
+    <view class="component">
+      <filter-result filter-config="{{filterConfig}}"></filter-result>
+    </view>
+  </view>
+  <view class="li">
+    <view class="type">type=cm_normal</view>
+    <view class="component">
+      <filter-result category="cm_normal" filter-config="{{filterConfig}}"></filter-result>
+    </view>
+  </view>
+  <view class="li"></view>
+</view>

@@ -1,0 +1,4 @@
+<!--common/zone-tree/zone-tree.wxml-->
+<filter-panel category="{{category}}" visible="{{visible}}" buttons="{{buttons}}" bindmlreset="onResetTap" bindmlsure="onSureTap" bindmlclose="onCloseTap">
+  <tree category="{{category}}" tree-data="{{treeData}}" bindchange="treeChange"></tree>
+</filter-panel>

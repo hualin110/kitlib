@@ -1,0 +1,10 @@
+/* pages/examples/link/link.wxss */
+.linkbtn{
+  height: 80rpx;
+  font-size: 40rpx;
+  line-height: 80rpx;
+  text-align: center;
+  margin: 80rpx 0;
+  background: #f5f5f5;
+  border: 2rpx solid #f5f5f5;
+}

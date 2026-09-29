@@ -1,0 +1,26 @@
+<!--components/typegroup/typegroup.wxml-->
+<view class="ul {{category}}">
+  <view wx:for="{{options}}" wx:key="value" class="li" data-value="{{item.value}}" data-id="{{item.id}}" bindtap="onItemTap" data-title="{{item.label}}" data-index="{{item.id}}">
+    <block wx:if="{{item.selected}}">
+      <text class="txt active">{{item.label}}</text>
+      <view class="li-icon selected" wx:if="{{category=='wc_normal'}}">
+        <i class="icon iconfont icon-gouxuan"></i>
+      </view>
+      <view class="li-icon selected" wx:elif="{{category=='cm'}}">
+        <i class="icon iconfont icon-gouxuan icon-gouxuan-xuanzhong"></i>
+      </view>
+      <view class="li-icon selected" wx:elif="{{category=='cm_normal'}}">
+        <i class="icon iconfont icon-gouxuan icon-gouxuan-xuanzhong"></i>
+      </view>
+      <view class="li-icon selected" wx:elif="{{category=='hk'}}">
+        <i class="icon iconfont  icon-gouxuan icon-gouxuan-xuanzhong-hk"></i>
+      </view>
+    </block>
+    <block wx:else>
+      <text class="txt">{{item.label}}</text>
+      <view class="li-icon">
+        <view class='no_sel'></view>
+      </view>
+    </block>
+  </view>
+</view>

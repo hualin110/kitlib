@@ -1,0 +1,83 @@
+<!--pages/examples/tab/tab.wxml-->
+<wxs module="const" src="./../../../wxs/const.wxs"></wxs>
+<view class='box'>
+
+  <view class="backdrop-box">
+    <view class='tips'>样式类型：category=backdrop</view>
+    <tab category="backdrop" options="{{backdrop.options}}" bindchange="tabChange"></tab>
+  </view>
+
+
+  <view class="demo-mold">
+    <view>传入类型参数mold</view>
+    <tab category="promote" options="{{tabData.options}}" bindchange="tabChange" mold="true">
+      <block wx:key="key" wx:for="{{esfList}}" wx:for-index="idx" wx:for-item="item">
+        <view class='main-box'>
+          <view class='item-image'>
+          <webp class="item-image" model="aspectFill" imgstyle="house-image" src="{{item.img}}"  defaultImg=""></webp>
+        </view>
+          <view>{{item.title}}</view>
+        </view>
+      </block>
+    </tab>
+  </view>
+
+  <view class="icontab-box">
+    <view class='tips'>样式类型：category=icontab</view>
+    <tab category="icontab" options="{{icontab.options}}" bindchange="tabChange"></tab>
+  </view>
+
+  <view class="map-icontab-box">
+    <view class='tips'>样式类型：category=icontab</view>
+    <tab category="mapicontab" options="{{icontab.options}}" bindchange="tabChange"></tab>
+  </view>
+
+  <view wx:for="{{showList}}" wx:key="value" class='{{item.type}}'>
+    <view class='tips'>样式类型：category={{item.type}}</view>
+    <!--
+    tabData={
+      options:[{
+        id:'',
+        label:'',
+        value:'',
+        selected:false
+      }]
+    }
+    -->
+  <tab category="{{item.type}}" options="{{tabData.options}}" bindchange="tabChange" mold="">
+  <view wx:for="{{tabData.options}}" wx:key="value" slot="{{item.id}}">
+    <block wx:if="{{item.id==const.PAGE_ERSHOUFANG_LIST}}">
+      <block wx:key="key" wx:for="{{houseList}}" wx:for-index="idx" wx:for-item="item">
+      <view class='main-box'>
+         <view class='item-image'>
+        <webp class="item-image" model="aspectFill" imgstyle="house-image" src="{{item.img}}"  defaultImg=""></webp>
+      </view>
+        <view>{{item.title}}</view>
+      </view>
+      </block>
+    </block>
+    <block wx:elif="{{item.id==const.PAGE_XINFANG_LIST}}">
+      <block wx:key="key" wx:for="{{esfList}}" wx:for-index="idx" wx:for-item="item">
+     <view class='main-box'>
+         <view class='item-image'>
+        <webp class="item-image" model="aspectFill" imgstyle="house-image" src="{{item.img}}"  defaultImg=""></webp>
+      </view>
+        <view>{{item.title}}</view>
+      </view>
+      </block>
+    </block>
+    <block wx:elif="{{item.id==const.PAGE_ZUFANG_LIST}}">
+      <block wx:key="key" wx:for="{{zfList}}" wx:for-index="idx" wx:for-item="item">
+      <view class='main-box'>
+         <view class='item-image'>
+        <webp class="item-image" model="aspectFill" imgstyle="house-image" src="{{item.img}}"  defaultImg=""></webp>
+      </view>
+        <view>{{item.title}}</view>
+      </view>
+      </block>
+    </block>
+  </view>
+</tab> 
+</view>
+</view>
+ 

@@ -1,0 +1,5 @@
+{
+  "usingComponents":{
+    "wxlogin":"/common/wxlogin/wxlogin"
+  }
+}

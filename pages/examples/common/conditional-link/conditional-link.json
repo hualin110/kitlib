@@ -1,0 +1,5 @@
+{
+  "usingComponents": {
+    "conditional-link": "/common/conditional-link/conditional-link"
+  }
+}

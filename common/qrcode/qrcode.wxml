@@ -1,0 +1,21 @@
+<!--common/qrcode/qrcode.wxml-->
+<view class="detail-copy" bindtap="copyInform">
+  <slot></slot>
+</view>
+<view class='mask' wx:if='{{showModel}}' catchtouchmove="stopPageScroll">
+  <view class='modal-box' catchtouchmove="stopPageScroll">
+    <view class="modal-content" catchtap="copyCancel">
+      <i class='icon iconfont icon-guanbi'></i>
+    </view>
+    <view class="modal-img">
+      <webp src="{{qrcode}}" defaultImg=""></webp>
+    </view>
+    <view class='modal-text'>
+      微信號：{{wechatId}}
+    </view>
+    <view class='modal-btn-wrapper'>
+      <view class='cancel-btn' catchtap='copyConfirm'>複製微信號</view>
+      <view class='confirm-btn' catchtap='downloadImg'>保存二維碼</view>
+    </view>
+  </view>
+</view>

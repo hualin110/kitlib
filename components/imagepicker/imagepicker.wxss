@@ -1,0 +1,150 @@
+/* common/imagepicker/imagepicker.wxss */
+.detail-save-pic{
+  font-size: 22rpx;
+  color: #333;
+}
+.detail-save-ljgpic {
+  font-size: 22rpx;
+  color: #FFF;
+}
+.mask{
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0,0,0,0.35);
+  z-index: 500;
+}
+.mask-content{
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #fff;
+  border-radius: 6rpx;
+  padding: 0 45rpx;
+}
+.img-title{
+  line-height: 88rpx;
+  margin-bottom: 14rpx;
+  font-size: 34rpx;
+  color: #333;
+  letter-spacing: 0;
+  text-align: center;
+}
+.img-content{
+  width: 200rpx;
+  height: 140rpx;
+  margin: 0 30rpx 24rpx 0;
+  border-radius: 4rpx;
+  overflow: hidden;
+  float: left;
+  position: relative;
+}
+.clearf:after{
+  content: '';
+  overflow: hidden;
+  height: 0;
+  line-height: 0;
+  visibility: hidden;
+  clear: both;
+  display: block;
+}
+.webp-img{
+  width: 100%;
+  height: 100%;
+}
+.img-content:nth-child(3n){
+  margin-right: 0;
+}
+.img-serial{
+  width: 32rpx;
+  height: 32rpx;
+  line-height: 32rpx;
+  font-size: 22rpx;
+  border-radius: 50%;
+  color: #fff;
+  letter-spacing: 0;
+  text-align: center;
+  background: #edbb12;
+  position: absolute;
+  top: 8rpx;
+  right: 8rpx;
+  z-index: 502;
+}
+.img-box>scroll-view{
+  max-height: 680rpx;
+}
+.img-model{
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.50);
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 501;
+}
+.save-btn{
+  line-height: 90rpx;
+  font-size: 30rpx;
+  color: #292630;
+  letter-spacing: 0;
+  text-align: center;
+  border-top: 1rpx solid #eee;
+}
+.down-progress{
+  width: 400rpx;
+  height: 400rpx;
+  background: #fff;
+  margin: 0 auto;
+  border-radius: 12rpx;
+  position: fixed;
+  top: 250rpx;
+  left:50%;
+  z-index: 503;
+  transform: translate(-50%,0);
+}
+.progress-content{
+  width: 172rpx;
+  height: 172rpx;
+  margin: 86rpx auto 22rpx;
+  padding: 16rpx;
+  border-radius: 50%;
+  border: 4rpx solid #F0B80E;
+}
+.progress-crial{
+  width: 140rpx;
+  height: 140rpx;
+  border-radius: 50%;
+  margin: 16rpx auto;
+  overflow: hidden;
+  position: relative;
+}
+.progress-num{
+  font-size: 34rpx;
+  color: #6D5303;
+  letter-spacing: 0;
+  position: absolute;
+  top: 45rpx;
+  left: 50%;
+  transform: translate(-50%,0);
+  z-index: 504;
+}
+.progress-line{
+  width: 100%;
+  transform: rotate(-90deg);
+}
+.save-loading{
+  font-size: 34rpx;
+  color: #2F2A3A;
+  letter-spacing: 0;
+  text-align:center;
+}
+.img-content .webp-img image{
+  width: 100%;
+  height: 100%;
+}

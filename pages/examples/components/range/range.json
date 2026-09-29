@@ -1,0 +1,5 @@
+{
+  "usingComponents": {
+    "range":"/components/range/range"
+  }
+}

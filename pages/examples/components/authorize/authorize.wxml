@@ -1,0 +1,5 @@
+<!--pages/examples/authorize/authorize.wxml-->
+<text>{{showText}}</text>
+<view class="auth">
+<authorize scope="scope.userLocation" desc="同意此应用访问你的地理位置" title="获取微信授权" bindsuccess="success" bindfail="bindfail"></authorize>
+</view>

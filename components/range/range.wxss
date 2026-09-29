@@ -1,0 +1,135 @@
+/* components/range/range.wxss */
+/*公共样式*/
+.range-ipt{
+  text-align: center;
+  font-size:24rpx;
+  color:#666;
+  margin:24rpx 30rpx;
+}
+
+.surebtn{
+  margin:30rpx;
+  text-align: center;
+  line-height: 80rpx;
+  font-size: 32rpx;
+  background-color:#E95533;
+  color:#fff;
+}
+
+.ipt-container {
+  width: 234rpx;
+  border: 1px solid #f4f4f4;
+  display: inline-block;
+  vertical-align: middle;
+  margin: 0 10rpx;
+  padding: 0;
+  font-size: 24rpx;
+}
+
+.ipt{
+  height: 60rpx;
+  line-height: 60rpx;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.unit {
+  width: 50rpx;
+  text-align: center;
+  font-size: 24rpx;
+  color: #9b9b9b;
+  display: inline-block;
+}
+
+/*----------------分隔线-----------------------*/
+/*价格筛选菜单样式*/
+.price .ipt-container{
+  width:220rpx;
+  border: 1rpx solid #eee;
+  background-color:#F7F7F7;
+}
+
+.price .title{
+  display: inline-block;
+}
+
+.price .ipt{
+  width: 100%;
+}
+
+/*更多筛选公共样式*/
+.normal .ipt{
+  width: 180rpx;
+  /* border: 2rpx solid #900; */
+}
+
+/*带最低最高标签输入框样式*/
+.wc_special.range-ipt {
+  margin: 0;
+}
+
+.wc_special .ipt-container{
+  width: 300rpx;
+  margin: 0;
+}
+
+.wc_special .title{
+  text-align: left;
+  margin: 20rpx 0;
+  line-height: 34rpx;
+}
+
+.wc_special .ipt{
+  width: 180rpx;
+  /* border: 2rpx solid #900; */
+}
+
+.wc_special .ipt-placeholder{
+  font-size: 24rpx;
+  color: #9b9b9b;
+  display: inline-block;
+  text-indent: 10rpx;
+  color: #919399;
+}
+
+.wc_special .line{
+  margin: 0 16rpx;
+  color: rgba(244,244,244,1);
+}
+
+/*带自定义placeholder输入框样式*/
+.new_special .title{
+  text-align: left;
+  margin-top: 36rpx;
+  line-height: 34rpx;
+  margin-bottom: 18rpx;
+}
+
+.new_special.range-ipt {
+  margin: 0;
+}
+
+.new_special .ipt-container{
+  width: 300rpx;
+  margin: 0;
+}
+
+.new_special .ipt-container .ipt {
+  width: 100%;
+  padding: 0 20rpx;
+  box-sizing: border-box;
+}
+
+.new_special .line{
+  margin: 0 16rpx;
+  color: rgba(244,244,244,1);
+}
+
+.cm-hk .surebtn {
+  margin: 30rpx;
+  text-align: center;
+  line-height: 80rpx;
+  font-size: 32rpx;
+  background-color: #EDB50C;
+  color: #fff;
+}

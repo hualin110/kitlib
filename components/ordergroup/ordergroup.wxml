@@ -1,0 +1,21 @@
+<!--components/ordergroup/ordergroup.wxml-->
+<view class="default-list ul {{category}}">
+  <view wx:for="{{options}}" wx:key="id" data-value="{{item.value}}" data-id="{{item.id}}" data-title="{{item.label}}" data-index="{{item.id}}" bindtap="onItemTap" class="li col black">
+    <block wx:if="{{item.selected}}">
+      <text class="active txt">{{item.label}}</text>
+      <i wx:if="{{item.selectIcon}}" class="icon iconfont order-icon active {{item.selectIcon}}"></i>
+      <!-- <block wx:elif="{{category!=='wc_special'}}">
+        <i wx:if="{{category === 'szwc_special'}}" class="icon iconfont order-icon active icon-gouxuan"></i>
+        <i wx:else class="icon iconfont order-icon active {{item.icon}}"></i>
+      </block> -->
+    </block>
+    <block wx:else>
+      <text class="txt">{{item.label}}</text>
+      <i wx:if="{{item.icon}}" class="icon iconfont order-icon down {{item.icon}}"></i>
+      <!-- <block wx:if="{{category!=='wc_special'&&category!=='szwc_special'}}">
+        <i class="icon iconfont order-icon down {{item.icon}}"></i>
+      </block> -->
+    </block>
+    <text class="ivm"></text>
+  </view>
+</view>

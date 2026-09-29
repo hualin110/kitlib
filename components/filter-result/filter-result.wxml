@@ -1,0 +1,20 @@
+<!--components/filter-result/filter-result.wxml-->
+<view class="{{category}}">
+  <view class="filter-container">
+    <view class="filter row">
+      <view wx:for="{{filterConfig}}" wx:key="id" class="filter-nav col s3" bindtap="switchFilter" data-type="{{item.id}}" data-title="{{item.defaultLabel}}" data-index="{{item.id}}">
+        <block wx:if="{{item.value}}">
+          <text class="txt active mr10">{{item.value}}</text>
+          <view wx:if="{{item.selected}}" class="pointer_down active selected vm"></view>
+          <view wx:elif="{{!item.selected}}" class="pointer_down active vm"></view>
+        </block>
+        <block wx:else>
+          <text class="txt mr10">{{item.label}}</text>
+          <view wx:if="{{item.selected}}" class="pointer_down selected vm"></view>
+          <view wx:elif="{{!item.selected}}" class="pointer_down vm"></view>
+        </block>
+        <text class="ivm"></text>
+      </view>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,9 @@
+<!--pages/examples/common/wxlogin/wxlogin.wxml-->
+<view class="login-container">
+  <text>* 请将本示例的 appid 替换为你自己的小程序 appid 后使用</text>
+  <view>
+    <wxlogin btnstyle="btnstyle" bindsuccess="getPhoneNumberSuccess" bindfail="getPhoneNumberFail">
+      微信授权登录
+    </wxlogin>
+  </view>
+</view>

@@ -1,0 +1,71 @@
+/* components/typegroup/typegroup.wxss */
+@import "../../styles/icon.wxss";
+
+.li{
+  text-align: center;
+  font-size:28rpx;
+  line-height: 88rpx;
+  color:#2A2A00;
+  border-top:1rpx solid #eee;
+  position: relative;
+}
+
+.li:nth-child(1){
+  border-top:0 none;
+}
+
+.li .li-icon{
+  position: absolute;
+  top:50%;
+  right:44rpx;
+  transform: translateY(-50%);
+  -webkit-transform: translateY(-50%);
+  -moz-transform: translateY(-50%);
+}
+
+.wc_normal .active{
+  color:#E2594A;
+}
+
+/* .li-icon .ic{
+  width:36rpx;
+  height: 36rpx;
+} */
+.no_sel{
+	border: 2rpx solid #DFDFDF;
+	width: 36rpx;
+	height: 36rpx;
+	box-sizing: border-box;
+	border-radius: 50%;
+}
+
+.icon-gouxuan{
+	font-size: 36rpx;
+	color: #E2594A;
+}
+
+.cm .li .selected,.cm_normal .li .selected{
+  border-color: #EDB50C;
+}
+
+.cm .active,.cm_normal .active{
+  color:#EDB50C;
+}
+
+.icon-gouxuan-xuanzhong{
+	font-size: 38rpx;
+	color: #EDB50C;
+}
+
+.hk .li .selected{
+  border-color: #0272BA;
+}
+
+.hk .active{
+  color:#0272BA;
+}
+
+.icon-gouxuan-xuanzhong-hk{
+	font-size: 38rpx;
+	color: #0272BA;
+}

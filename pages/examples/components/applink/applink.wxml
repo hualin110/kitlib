@@ -1,0 +1,5 @@
+<!--pages/examples/applink/applink.wxml-->
+
+<applink mId="" citycode="" target=""  binderror="errorHandler" data-index="" data-title="">
+  <view>打开app</view>
+</applink>

@@ -1,0 +1,3 @@
+<!--pages/examples/common/auth/auth.wxml-->
+<!-- 授权流程默认自动同意（common/auth 在 attached 时置为已同意），故 UI 自动隐藏，属组件设计行为。 -->
+<auth></auth>

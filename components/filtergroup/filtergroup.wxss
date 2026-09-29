@@ -1,0 +1,242 @@
+/* components/filtergroup/filtergroup.wxss */
+/* @import "../../styles/common.wxss";
+@import "../../styles/global.wxss"; */
+
+.group {
+  background-color: #fff;
+  border-bottom: 1rpx solid #eee;
+  border-top: 1rpx solid rgba(0, 0,0, 0);
+}
+
+.group-title {
+  color: #333;
+  font-size: 32rpx;
+  margin: 30rpx;
+}
+.group-title .group-tip{
+  font-size: 24rpx;
+}
+
+.group-block {
+  margin: 30rpx;
+  display: flex;
+  display: -webkit-flex;
+  flex-wrap: wrap;
+}
+
+.option {
+  flex: 0 none;
+  margin: 12rpx 0;
+  margin-right: 20rpx;
+  text-align: center;
+  font-size: 24rpx;
+  color: #666;
+  line-height: 60rpx;
+  border-radius: 5rpx;
+  background-color: #f4f4f4;
+  border: 1rpx solid #eee;
+  box-sizing: border-box;
+  display: flex;
+  display: -webkit-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cm .option,.cm_normal .option ,.wc_normal .option ,.szwc_special .option ,.wc_normal .option{
+  min-width: 148rpx;
+}
+
+.cm .option.selected,.cm_normal .option.selected  {
+  color: #EDB50C;
+  background: rgba(237, 181, 12, .15);
+  border-radius: 2px;
+  border: 1rpx solid rgba(237, 181, 12, .15);
+}
+
+.wc_normal .option.selected {
+  color: #e2594a;
+  background-color: rgba(252, 210, 205, 1);
+  border: 1rpx solid rgba(252, 210, 205, 1);
+}
+
+.range-ipt {
+  text-align: center;
+  font-size: 24rpx;
+  color: #666;
+  margin: 24rpx 30rpx;
+}
+
+.ipt-container {
+  width: 234rpx;
+  height: 60rpx;
+  min-height: 0;
+  line-height: 60rpx;
+  border: 1px solid #f4f4f4;
+  display: inline-block;
+  vertical-align: middle;
+  margin: 0 10rpx;
+  padding: 0;
+  font-size: 24rpx;
+}
+
+.ipt {
+  width: 180rpx;
+  height: 100%;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.unit {
+  width: 50rpx;
+  text-align: center;
+  font-size: 24rpx;
+  color: #9b9b9b;
+  display: inline-block;
+}
+.wc_special{
+  border: 0;
+}
+.wc_special .group-block{
+  margin-left: 46rpx;
+}
+.wc_special .option{
+  min-width: 148rpx;
+  background:rgba(247,248,250,1);
+  border-radius:4rpx;
+  border: 0;
+  color: #919399;
+}
+
+.wc_special .option.selected {
+  background:rgba(247,51,67,.15);
+  color: rgba(247,51,67);
+}
+
+.wc_special .custom-text{
+  display: block;
+  text-align: left;
+  margin-top: 20rpx;
+  line-height: 34rpx;
+  margin-bottom: 18rpx;
+}
+.wc_special .range-ipt {
+  margin: 0;
+}
+.wc_special .ipt-container{
+  margin: 0;
+}
+.wc_special .line{
+  margin: 0 16rpx;
+  color: rgba(244,244,244,1);
+}
+.wc_special .ipt-container{
+  width: 300rpx;
+}
+
+.mtext{
+  font-size: 24rpx;
+  color: #9b9b9b;
+  display: inline-block;
+  text-indent: 10rpx;
+  color: #919399;
+}
+.szwc_special.group{
+  border: 0;
+}
+.szwc_special .option.selected {
+  background-color:#FF2D19;
+  color: #FFFFFF;
+  border-radius: 6rpx;
+}
+.szwc_special .option{
+  height: 60rpx;
+  min-width: 150rpx;
+  background-color: #F3F6F8;
+  color: #333333;
+  border: 0;
+}
+
+.label.group{
+  border: 0;
+}
+.label .option.selected {
+  background-color:rgba(0, 118, 255, 0.1);
+  color: #0076FF;
+  border-radius: 6rpx;
+  border: 0;
+}
+.label .option{
+  height: 60rpx;
+  padding: 0 24rpx;
+  background-color: #FFF;
+  color: #333333;
+  border: 2rpx solid #000000;
+  border-radius: 4rpx;
+}
+
+
+.new_special{
+  border: 0;
+}
+.new_special .group-block{
+  margin-left: 46rpx;
+}
+.new_special .option{
+  min-width: 148rpx;
+  background:rgba(247,248,250,1);
+  border-radius:4rpx;
+  border: 0;
+  color: #919399;
+}
+
+.new_special .option.selected {
+  background:rgba(247,51,67,.15);
+  color: rgba(247,51,67);
+}
+
+.new_special .custom-text{
+  display: block;
+  text-align: left;
+  margin-top: 36rpx;
+  line-height: 34rpx;
+  margin-bottom: 18rpx;
+}
+.new_special .range-ipt {
+  margin: 0;
+}
+.new_special .ipt-container{
+  margin: 0;
+}
+.new_special .ipt-container .ipt {
+  width: 100%;
+  height: 100%;
+  padding: 0 20rpx;
+  box-sizing: border-box;
+  vertical-align: unset;
+}
+
+.new_special .line{
+  margin: 0 16rpx;
+  color: rgba(244,244,244,1);
+}
+.new_special .ipt-container{
+  width: 300rpx;
+}
+
+.cm-hk .option ,.wc_normal .option ,.szwc_special .option ,.wc_normal .option{
+  min-width: 148rpx;
+}
+.cm-hk .option.selected {
+  color: #106FC4;
+  background: rgba(16, 111, 196, 0.1);
+  border-radius: 2px;
+  border: 1rpx solid rgba(237, 181, 12, .15);
+}
+.cm-hk .surebtn {
+  margin: 30rpx;
+  text-align: center;
+  line-height: 80rpx;
+  font-size: 32rpx;
+  background-color: #EDB50C;
+  color: #fff;
+}

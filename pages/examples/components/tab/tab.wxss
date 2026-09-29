@@ -1,0 +1,41 @@
+/* pages/examples/tab/tab.wxss */
+
+.item-image {
+  width: 200rpx;
+  height: 150rpx;
+  overflow: hidden;
+}
+
+.house-image {
+  width: 200rpx;
+  height: 150rpx;
+}
+
+.tips{
+  height: 30rpx;
+  padding:0 20rpx;
+  color: #333;
+  line-height: 30rpx;
+  font-size: 24rpx;
+
+}
+
+.main-box{
+  padding: 10rpx 30rpx;
+  margin-bottom: 140rpx;
+}
+
+.overview{
+  background: #333;
+}
+.overview .tips{
+  color: #ffffff;
+}
+
+.icontab-box{
+  padding: 20rpx;
+  background: #292630; 
+}.icontab-box .tips{
+  color: #FFFFFF;
+  margin-bottom: 20rpx;
+}

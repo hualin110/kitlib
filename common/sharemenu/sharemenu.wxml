@@ -1,0 +1,26 @@
+<!--common/sharemenu/sharemenu.wxml-->
+<view bindtap="specialShare">
+    <slot></slot>
+</view>
+<view class="share-friends" catchtouchmove="stopPageScroll" wx:if="{{isShareFriends}}">
+    <view class='mask' bindtap='shareClickHandler'></view>
+    <view class="share-friends-box">
+        <view class="share-friends-content">
+            <view></view>
+            <block wx:for="{{items}}" wx:key="index">
+                <view class="share-friends-icon share-icon-frist" bindtap='shareClickHandler' wx:if="{{item.id=='share'}}" data-title="{{item.id}}">
+                    <button open-type="share" data-extend="false" class="shareBtn">
+                        <image src="{{item.icon}}"></image>
+                        <text>{{item.label}}</text>
+                    </button>
+                </view>
+                <view class="share-friends-icon" catchtap="pushSend" wx:if="{{item.id=='sharetimeline'}}">
+                    <image src="{{item.icon}}"></image>
+                    <text>{{item.label}}</text>
+                </view>
+            </block>
+            <view></view>
+        </view>
+        <view class="share-friends-cancel" data-title="cancel" bindtap='shareClickHandler'>取消</view>
+    </view>
+</view>

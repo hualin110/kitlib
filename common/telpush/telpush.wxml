@@ -1,0 +1,22 @@
+<!--common/telpush/telpush.wxml-->
+<view class="container" bindtap="onTap">
+  <slot></slot>
+</view>
+<view wx:if="{{visible}}" class="module-modal">
+  <view class="modal-bg">
+    <view class="modal-box">
+      <view class="title">需要您的授权</view>
+      <view class="content">
+        为更好的为您服务及联络，请同意授权手机号{{mobile}}展示给我，其他经纪人不会看到哦！
+      </view>
+      <view class="btn-container">
+        <button type="default" class="deny-btn" hover-class='btn-hover' plain1="true"
+          bindtap="cancelHandler">不同意</button>
+        <button wx:if="{{mobile}}" type="default" class="agree-btn" hover-class='btn-hover'
+          bindtap="sureHandler">同意</button>
+        <button wx:else type="default" class="agree-btn" open-type="getPhoneNumber" bindgetphonenumber="getPhoneNumber"
+          hover-class='btn-hover'>同意</button>
+      </view>
+    </view>
+  </view>
+</view>

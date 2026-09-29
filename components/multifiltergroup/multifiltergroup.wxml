@@ -1,0 +1,19 @@
+<!--components/multifiltergroup/multifiltergroup.wxml-->
+<view class="group {{category}}">
+  <view class="group-title">
+    <text>{{title}}</text>
+    <text wx:if="{{category == 'wc_special' && title}}" class="group-tip">（多选）</text>
+  </view>
+  <view class="group-block row">
+    <block wx:for="{{options}}" wx:key="value">
+      <view wx:if="{{item.selected}}" class="option col s3 selected" bindtap="onItemTap" data-id="{{item.id}}" data-value="{{item.value}}" data-title="{{item.label}}" data-index="{{item.id}}">
+        <text>{{item.label}}</text>
+        <text class="ivm"></text>
+      </view>
+      <view wx:else class="option col s3" bindtap="onItemTap" data-id="{{item.id}}" data-value="{{item.value}}" data-title="{{item.label}}" data-index="{{item.id}}">
+        <text>{{item.label}}</text>
+        <text class="ivm"></text>
+      </view>
+    </block>
+  </view>
+</view>

@@ -1,0 +1,7 @@
+/* pages/examples/filter-result/filter-result.wxss */
+.ul{
+  margin:20rpx;
+}
+.li{
+  margin:20rpx 0;
+}

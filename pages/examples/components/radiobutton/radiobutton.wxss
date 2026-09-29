@@ -1,0 +1,9 @@
+/* pages/examples/radiobutton/radiobutton.wxss */
+
+.radiobutton{
+  width: 120rpx;
+  margin: 100rpx auto;
+}
+.tips{
+  margin-top: 40rpx;
+}

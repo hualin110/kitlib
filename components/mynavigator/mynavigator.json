@@ -1,0 +1,6 @@
+{
+  "component": true,
+  "usingComponents": {
+    "formreport": "../../common/formreport/formreport"
+  }
+}

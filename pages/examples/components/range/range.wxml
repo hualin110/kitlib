@@ -1,0 +1,6 @@
+<!--pages/examples/range/range.wxml-->
+<block wx:for="{{ranges}}" wx:key="category">
+  <range category="{{item.category}}" unit="{{item.unit}}" model:min="{{item.min}}" model:max="{{item.max}}" bindchange="onCunstomChange"></range>
+  <view class="split"></view>
+</block>
+

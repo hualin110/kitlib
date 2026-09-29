@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+        <html>
+        <head>
+            <meta charset="UTF-8">
+            <title></title>
+            <style>
+/* From extension vscode.github */
+/*---------------------------------------------------------------------------------------------
+ *  Copyright (c) Microsoft Corporation. All rights reserved.
+ *  Licensed under the MIT License. See License.txt in the project root for license information.
+ *--------------------------------------------------------------------------------------------*/
+
+.vscode-dark img[src$=\#gh-light-mode-only],
+.vscode-light img[src$=\#gh-dark-mode-only],
+.vscode-high-contrast:not(.vscode-high-contrast-light) img[src$=\#gh-light-mode-only],
+.vscode-high-contrast-light img[src$=\#gh-dark-mode-only] {
+	display: none;
+}
+
+</style>
+            
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Microsoft/vscode/extensions/markdown-language-features/media/markdown.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Microsoft/vscode/extensions/markdown-language-features/media/highlight.css">
+<style>
+            body {
+                font-family: -apple-system, BlinkMacSystemFont, 'Segoe WPC', 'Segoe UI', system-ui, 'Ubuntu', 'Droid Sans', sans-serif;
+                font-size: 14px;
+                line-height: 1.6;
+            }
+        </style>
+        <style>
+.task-list-item {
+    list-style-type: none;
+}
+
+.task-list-item-checkbox {
+    margin-left: -20px;
+    vertical-align: middle;
+    pointer-events: none;
+}
+</style>
+<style>
+:root {
+  --color-note: #0969da;
+  --color-tip: #1a7f37;
+  --color-warning: #9a6700;
+  --color-severe: #bc4c00;
+  --color-caution: #d1242f;
+  --color-important: #8250df;
+}
+
+</style>
+<style>
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-note: #2f81f7;
+    --color-tip: #3fb950;
+    --color-warning: #d29922;
+    --color-severe: #db6d28;
+    --color-caution: #f85149;
+    --color-important: #a371f7;
+  }
+}
+
+</style>
+<style>
+.markdown-alert {
+  padding: 0.5rem 1rem;
+  margin-bottom: 16px;
+  color: inherit;
+  border-left: .25em solid #888;
+}
+
+.markdown-alert>:first-child {
+  margin-top: 0
+}
+
+.markdown-alert>:last-child {
+  margin-bottom: 0
+}
+
+.markdown-alert .markdown-alert-title {
+  display: flex;
+  font-weight: 500;
+  align-items: center;
+  line-height: 1
+}
+
+.markdown-alert .markdown-alert-title .octicon {
+  margin-right: 0.5rem;
+  display: inline-block;
+  overflow: visible !important;
+  vertical-align: text-bottom;
+  fill: currentColor;
+}
+
+.markdown-alert.markdown-alert-note {
+  border-left-color: var(--color-note);
+}
+
+.markdown-alert.markdown-alert-note .markdown-alert-title {
+  color: var(--color-note);
+}
+
+.markdown-alert.markdown-alert-important {
+  border-left-color: var(--color-important);
+}
+
+.markdown-alert.markdown-alert-important .markdown-alert-title {
+  color: var(--color-important);
+}
+
+.markdown-alert.markdown-alert-warning {
+  border-left-color: var(--color-warning);
+}
+
+.markdown-alert.markdown-alert-warning .markdown-alert-title {
+  color: var(--color-warning);
+}
+
+.markdown-alert.markdown-alert-tip {
+  border-left-color: var(--color-tip);
+}
+
+.markdown-alert.markdown-alert-tip .markdown-alert-title {
+  color: var(--color-tip);
+}
+
+.markdown-alert.markdown-alert-caution {
+  border-left-color: var(--color-caution);
+}
+
+.markdown-alert.markdown-alert-caution .markdown-alert-title {
+  color: var(--color-caution);
+}
+
+</style>
+        
+        </head>
+        <body class="vscode-body vscode-light">
+            <ul>
+<li>
+<h1 id="微信小程序公共组件文档整理">微信小程序公共组件文档整理</h1>
+</li>
+<li>
+<p>表单</p>
+<ul>
+<li>filtergroup（单选）：更多单选按钮组
+<ul>
+<li>属性：
+<ol>
+<li>title：组件组标题</li>
+<li>selectValue：当前选中选项值</li>
+<li>options：组件菜单选项
+<ul>
+<li>id：选项id标识</li>
+<li>label：选项标签名</li>
+<li>value：选项值</li>
+<li>selected：是否选中状态</li>
+<li>icon：选项图标（可选）</li>
+<li>img：图片（可选）</li>
+</ul>
+</li>
+<li>custom：是否包含自定义</li>
+<li>min：自定义最小值，仅custom为true时有效</li>
+<li>max：自定义最大值，仅custom为true时有效</li>
+<li>unit：自定义显示单位，仅custom为true时有效</li>
+<li>category：组件类型，（定义规则：项目简写_自定义标识，其中项目简写：找房小程序 wc，C管家 cm）</li>
+</ol>
+</li>
+<li>支持事件
+<table>
+<thead>
+<tr>
+<th style="text-align:left">事件名称</th>
+<th style="text-align:left">携带参数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">change</td>
+<td style="text-align:left">切换选项时触发，参数：selectedOption 选中的选项value值，String</td>
+</tr>
+<tr>
+<td style="text-align:left">MinChange</td>
+<td style="text-align:left">最小值改变时触发，参数：value 当前最小值，String</td>
+</tr>
+<tr>
+<td style="text-align:left">MaxChange</td>
+<td style="text-align:left">最大值改变时触发，参数：value 当前最大值，String</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>示例</li>
+<li>
+<pre><code>&lt;filtergroup category=&quot;&quot; selectedValue=&quot;&quot; title=&quot;&quot; options=&quot;&quot; bindMinChange=&quot;&quot; bindMaxChange=&quot;&quot; bindchange=&quot;&quot; min=&quot;&quot; max=&quot;&quot; custom=&quot;true&quot;&gt;&lt;/filtergroup&gt;
+</code></pre>
+</li>
+<li>效果</li>
+</ul>
+</li>
+<li>multifiltergroup：更多多选按钮组
+<ul>
+<li>属性：
+<ol>
+<li>title：组件组标题</li>
+<li>selectValue：当前选中选项值</li>
+<li>options：组件菜单选项，同上</li>
+<li>category：组件类型</li>
+</ol>
+</li>
+<li>支持事件
+<table>
+<thead>
+<tr>
+<th style="text-align:left">事件名称</th>
+<th style="text-align:left">携带参数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">change</td>
+<td style="text-align:left">切换选项时触发，参数：selectedOption 选中的选项value值数组，Array</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>示例</li>
+<li>
+<pre><code>&lt;multifiltergroup category=&quot;&quot; selectedValue=&quot;&quot; title=&quot;&quot; options=&quot;&quot;  bindchange=&quot;&quot;&gt;&lt;/multifiltergroup&gt;
+</code></pre>
+</li>
+<li>效果</li>
+</ul>
+</li>
+<li>ordergroup：排序组件
+<ul>
+<li>属性：
+<ol>
+<li>selectValue：当前选中选项值</li>
+<li>options：组件菜单选项，同上</li>
+<li>category：组件类型</li>
+</ol>
+</li>
+<li>支持事件
+<table>
+<thead>
+<tr>
+<th style="text-align:left">事件名称</th>
+<th style="text-align:left">携带参数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">change</td>
+<td style="text-align:left">切换选项时触发，参数：selectedOption 选中的选项value值，String</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>示例</li>
+<li>
+<pre><code>&lt;ordergroup category=&quot;&quot; selectedValue=&quot;&quot; options=&quot;&quot; bindchange=&quot;&quot;&gt;&lt;/ordergroup&gt;
+</code></pre>
+</li>
+<li>效果</li>
+</ul>
+</li>
+<li>pricegroup：筛选列表单选组件
+<ul>
+<li>属性：
+<ol>
+<li>selectValue：当前选中选项值</li>
+<li>options：组件菜单选项，同上</li>
+<li>category：组件类型</li>
+</ol>
+</li>
+<li>支持事件
+<table>
+<thead>
+<tr>
+<th style="text-align:left">事件名称</th>
+<th style="text-align:left">携带参数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">change</td>
+<td style="text-align:left">切换选项时触发，参数：selectedOption 选中的选项value值，String</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>示例</li>
+<li>
+<pre><code>&lt;pricegroup category=&quot;&quot; selectedValue=&quot;&quot; options=&quot;&quot; bindchange=&quot;&quot;&gt;&lt;/pricegroup&gt;
+</code></pre>
+</li>
+<li>效果</li>
+</ul>
+</li>
+<li>typegroup：筛选列表带复选框的多选按钮组件
+<ul>
+<li>属性：
+<ol>
+<li>selectValue：当前选中选项值</li>
+<li>options：组件菜单选项，同上</li>
+<li>category：组件类型</li>
+</ol>
+</li>
+<li>支持事件
+<table>
+<thead>
+<tr>
+<th style="text-align:left">事件名称</th>
+<th style="text-align:left">携带参数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">change</td>
+<td style="text-align:left">切换选项时触发，参数：selectedOption 选中的选项value值数组，Array</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>示例</li>
+<li>
+<pre><code>&lt;typegroup category=&quot;&quot; selectedValue=&quot;&quot; options=&quot;&quot; bindchange=&quot;&quot;&gt;&lt;/typegroup&gt;
+</code></pre>
+</li>
+<li>效果</li>
+</ul>
+</li>
+<li>select：下拉列表组件
+<ul>
+<li>属性：
+<ol>
+<li>selectValue：当前选中选项值</li>
+<li>options：组件菜单选项，同上</li>
+</ol>
+</li>
+<li>支持事件
+<table>
+<thead>
+<tr>
+<th style="text-align:left">事件名称</th>
+<th style="text-align:left">携带参数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">change</td>
+<td style="text-align:left">切换选项时触发，参数：selectedOption 选中的选项value值，String</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>示例</li>
+<li>
+<pre><code>&lt;select options=&quot;&quot; selectValue=&quot;&quot; bindchange=&quot;&quot;&gt;&lt;/select&gt;
+</code></pre>
+</li>
+<li>效果</li>
+</ul>
+</li>
+<li>radiobutton：单选按钮
+<ul>
+<li>属性
+<ol>
+<li>type：组件类型</li>
+<li>selected：选中状态</li>
+<li>label：按钮文本</li>
+<li>selectedLabel：选中显示文本</li>
+</ol>
+</li>
+<li>支持事件
+<table>
+<thead>
+<tr>
+<th style="text-align:left">事件名称</th>
+<th style="text-align:left">携带参数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">select</td>
+<td style="text-align:left">点击状态改变时触发，参数：selected 选中状态，Boolean</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>示例</li>
+<li>
+<pre><code>&lt;radiobutton type=&quot;&quot; selected=&quot;&quot; label=&quot;&quot; selectedLabel=&quot;&quot; bindselect=&quot;&quot;&gt;&lt;/radiobutton&gt;
+</code></pre>
+</li>
+<li>效果</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<p>媒体</p>
+<ul>
+<li>webp：webp图片组件
+<ul>
+<li>属性
+<ol>
+<li>src：图片url</li>
+<li>mode：显示模式，同微信小程序image组件</li>
+<li>defaultImg：默认图片</li>
+<li>imgstyle：图片样式class</li>
+<li>width：图片宽度，单位px，仅pattern不为空时有效</li>
+<li>height：图片高度，单位px，仅pattern不为空时有效</li>
+<li>pattern：拼接模式，支持wxh_c（如：600x420_c）,wxh_w（如：600x420_w）,w_h（如：600_420）</li>
+<li>postfix：自定义后缀，可选</li>
+</ol>
+</li>
+<li>支持事件
+<table>
+<thead>
+<tr>
+<th style="text-align:left">事件名称</th>
+<th style="text-align:left">携带参数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">load</td>
+<td style="text-align:left">图片加载完成时触发，参数：无</td>
+</tr>
+<tr>
+<td style="text-align:left">error</td>
+<td style="text-align:left">图片加载失败时触发，参数：无</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>示例</li>
+<li>
+<pre><code>&lt;webp model=&quot;aspectFill&quot; imgstyle=&quot;&quot; src=&quot;&quot;  defaultImg=&quot;&quot;&gt;&lt;/webp&gt;
+</code></pre>
+</li>
+<li>效果</li>
+</ul>
+</li>
+<li>saveimage
+<ul>
+<li>属性</li>
+<li>支持事件</li>
+<li>示例</li>
+<li>效果</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<p>导航</p>
+<ul>
+<li>applink：打开app按钮组件
+<ul>
+<li>属性
+<ol>
+<li>mId：打开的app页面id</li>
+<li>citycode：城市编号</li>
+<li>target：打开app携带的参数</li>
+<li>data-index：gio圈选索引</li>
+<li>data-title：gio圈选名称</li>
+</ol>
+</li>
+<li>支持事件
+<table>
+<thead>
+<tr>
+<th style="text-align:left">事件名称</th>
+<th style="text-align:left">携带参数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">error</td>
+<td style="text-align:left">打开app失败时触发，参数：errorMsg 错误信息，String</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>示例</li>
+<li>
+<pre><code>&lt;applink mId=&quot;&quot; citycode=&quot;&quot; target=&quot;&quot;  binderror=&quot;errorHandler&quot; data-index=&quot;&quot; data-title=&quot;&quot;&gt;
+  &lt;view&gt;打开app&lt;/view&gt;
+&lt;/applink&gt;
+</code></pre>
+</li>
+<li>效果</li>
+</ul>
+</li>
+<li>link：自动识别url组件
+<ul>
+<li>属性
+<ol>
+<li>text：link标签内容</li>
+</ol>
+</li>
+<li>支持事件</li>
+<li>示例</li>
+<li>
+<pre><code>&lt;link text=&quot;点击跳转链接https://www.baidu.com&quot;&gt;&lt;/link&gt;
+</code></pre>
+</li>
+<li>效果</li>
+</ul>
+</li>
+<li>tab：tab切换组件
+<ul>
+<li>属性
+<ol>
+<li>type：组件类型</li>
+<li>selectValue：选中tab选项</li>
+<li>options：tab菜单选项列表，同上</li>
+</ol>
+</li>
+<li>支持事件
+<table>
+<thead>
+<tr>
+<th style="text-align:left">事件名称</th>
+<th style="text-align:left">携带参数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">change</td>
+<td style="text-align:left">切换选项时触发，参数：selectedOption 选中的选项value值，String</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>示例</li>
+<li>
+<pre><code>&lt;tab category=&quot;&quot; options=&quot;{{options}}&quot; bindchange=&quot;tabChange&quot;&gt;
+  &lt;view wx:for=&quot;{{options}}&quot; wx:key=&quot;value&quot; slot=&quot;{{item.id}}&quot;&gt;
+  &lt;/view&gt;
+&lt;/tab&gt;
+</code></pre>
+</li>
+<li>效果</li>
+</ul>
+</li>
+<li>mynavigator：可圈选，带埋点的导航组件
+<ul>
+<li>属性
+<ol>
+<li>url：跳转链接</li>
+<li>open-type：跳转方式</li>
+<li>target：跳转目标（当前小程序或其他小程序打开）</li>
+<li>app-id：跳转方式为打开小程序时，跳转的小程序的appid</li>
+<li>path：跳转方式为打开小程序时，跳转的小程序的页面</li>
+<li>extra-data：跳转方式为打开小程序时，传递给跳转的小程序的参数</li>
+<li>version：跳转方式为打开小程序时，打开小程序的版本</li>
+<li>data-title：点击事件监测名称</li>
+<li>data-index：点击事件监测的索引</li>
+</ol>
+</li>
+<li>支持事件</li>
+<li>示例</li>
+<li>
+<pre><code>&lt;mynavigator url=&quot;/pages/index/index&quot; open-type=&quot;navigate&quot; app-id=&quot;&quot; path=&quot;&quot; extra-data=&quot;&quot; version=&quot;&quot; target=&quot;&quot; data-title=&quot;&quot; data-index=&quot;&quot;&gt;
+    &lt;view class='showText'&gt;在新页面打开&lt;/view&gt;
+&lt;/mynavigator&gt;
+</code></pre>
+</li>
+<li>效果</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<p>界面</p>
+<ul>
+<li>modal：自定义模态提示框组件
+<ul>
+<li>属性
+<ol>
+<li>buttons：弹框按钮</li>
+<li>title：弹框标题</li>
+<li>content:弹框内容</li>
+<li>mask：是否显示遮罩层</li>
+<li>maskClickClose：点击遮罩层是否关闭弹框</li>
+<li>type：样式类型（自定义值）</li>
+</ol>
+</li>
+<li>支持事件
+<table>
+<thead>
+<tr>
+<th style="text-align:left">事件名称</th>
+<th style="text-align:left">携带参数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">mlattached</td>
+<td style="text-align:left">提示框显示时触发，参数：无</td>
+</tr>
+<tr>
+<td style="text-align:left">mlsure</td>
+<td style="text-align:left">点击确定按钮时触发，参数：无</td>
+</tr>
+<tr>
+<td style="text-align:left">mlcancel</td>
+<td style="text-align:left">点击取消按钮时触发，参数：无</td>
+</tr>
+<tr>
+<td style="text-align:left">mlclose</td>
+<td style="text-align:left">点击关闭按钮或遮罩层时（仅在maskClickClose为true时）触发，参数：无</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>示例</li>
+<li>
+<pre><code>&lt;modal bindmlattached='' bindmlsure='' bindmlcancel='' bindmlclose='' maskClickClose='{{false}}' title='' mask='{{true}}'&gt;
+&lt;/modal&gt;
+</code></pre>
+</li>
+<li>效果</li>
+</ul>
+</li>
+<li>actionsheet：底部弹出菜单
+<ul>
+<li>属性
+<ol>
+<li>type：横向或者纵向</li>
+<li>category：组件类型</li>
+<li>title：菜单标题</li>
+<li>options：菜单选项列表，同上</li>
+</ol>
+</li>
+<li>支持事件
+<table>
+<thead>
+<tr>
+<th style="text-align:left">事件名称</th>
+<th style="text-align:left">携带参数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">mlattached</td>
+<td style="text-align:left">提示框显示时触发，参数：无</td>
+</tr>
+<tr>
+<td style="text-align:left">mlsure</td>
+<td style="text-align:left">点击确定按钮时触发，参数：无</td>
+</tr>
+<tr>
+<td style="text-align:left">mlcancel</td>
+<td style="text-align:left">点击取消按钮时触发，参数：无</td>
+</tr>
+<tr>
+<td style="text-align:left">mlclose</td>
+<td style="text-align:left">点击关闭按钮或遮罩层时（仅在maskClickClose为true时）触发，参数：无</td>
+</tr>
+<tr>
+<td style="text-align:left">change</td>
+<td style="text-align:left">切换选项时触发，参数：selectedOption 选中的选项value值，String</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>示例</li>
+<li>
+<pre><code>&lt;actionsheet title=&quot;&quot; buttons=&quot;&quot; options=&quot;&quot; bindmlsure=&quot;sureHandler&quot; bindmlcancel=&quot;cancelHandler&quot; bindmlclose=&quot;closeHandler&quot; bindchange=&quot;changeHandler&quot; maskClickClose=&quot;{{true}}&quot;&gt;&lt;/actionsheet&gt;
+</code></pre>
+</li>
+</ul>
+</li>
+<li>responsive：iphoneX适配组件
+<ul>
+<li>属性</li>
+<li>支持事件</li>
+<li>示例</li>
+<li>效果</li>
+</ul>
+</li>
+<li>droplist：展开折叠组件
+<ul>
+<li>属性
+<ol>
+<li>label：切换按钮文本</li>
+<li>icon：切换按钮图标（可选）</li>
+<li>selected：是否选中，支持自定义初始值</li>
+</ol>
+</li>
+<li>支持事件
+<table>
+<thead>
+<tr>
+<th style="text-align:left">事件名称</th>
+<th style="text-align:left">携带参数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">change</td>
+<td style="text-align:left">展开或折叠时触发，参数：folded 当前展开折叠状态，Boolean</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>示例</li>
+<li>
+<pre><code>&lt;droplist label=&quot;&quot; icon=&quot;&quot; selected=&quot;&quot; bindchange=&quot;&quot;&gt;
+  &lt;view class=&quot;select-list&quot;&gt;
+  &lt;/view&gt;
+&lt;/droplist&gt;
+</code></pre>
+</li>
+<li>效果</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<p>功能</p>
+<ul>
+<li>tel：拨打电话组件
+<ul>
+<li>属性
+<ol>
+<li>phone：拨打的电话号码</li>
+</ol>
+</li>
+<li>支持事件
+<table>
+<thead>
+<tr>
+<th style="text-align:left">事件名称</th>
+<th style="text-align:left">携带参数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">confirm</td>
+<td style="text-align:left">点击呼叫时触发，参数：无</td>
+</tr>
+<tr>
+<td style="text-align:left">cancel</td>
+<td style="text-align:left">点击取消时触发，参数：无</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>示例</li>
+<li>
+<pre><code>&lt;tel phone=&quot;{{phone}}&quot; bindconfirm=&quot;&quot; bindcancel=&quot;&quot;&gt;
+  &lt;view class=&quot;call&quot;&gt;
+  点击拨打电话功能
+  &lt;/view&gt;
+&lt;/tel&gt;
+</code></pre>
+</li>
+<li>效果</li>
+</ul>
+</li>
+<li>authorize：微信授权组件
+<ul>
+<li>属性
+<ol>
+<li>scope：权限scope</li>
+<li>title：用户提示title</li>
+<li>desc：用户提示内容</li>
+</ol>
+</li>
+<li>支持事件
+<ol>
+<li>success：用户允许授权时触发，参数：暂无</li>
+<li>fail：用户拒绝授权时触发，参数：暂无</li>
+</ol>
+</li>
+<li>示例</li>
+<li>
+<pre><code>&lt;authorize scope=&quot;&quot; title=&quot;&quot; desc=&quot;&quot; bindsuccess=&quot;&quot; bindfail=&quot;&quot;&gt;
+  &lt;view&gt;获取地理位置授权&lt;/view&gt;
+&lt;/authorize&gt;
+</code></pre>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<p>其他</p>
+<ul>
+<li>imagepicker:图片选择组件
+<ul>
+<li>属性
+<ol>
+<li>urls:可选图片url</li>
+<li>count:最大选择数</li>
+</ol>
+</li>
+<li>支持事件
+<ol>
+<li>success：保存成功，参数：暂无</li>
+<li>fail：保存失败，参数：暂无</li>
+<li>complete：保存完成，参数：暂无</li>
+</ol>
+</li>
+</ul>
+</li>
+<li>copy：复制组件
+<ul>
+<li>content:复制内容数据（所需数据以键-值对形式提供，格式组件内处理）</li>
+<li>支持事件
+<ol>
+<li>success：复制成功，参数：暂无</li>
+<li>fail：复制失败，参数：暂无</li>
+<li>complete：复制完成，参数：暂无</li>
+</ol>
+</li>
+</ul>
+</li>
+<li>subscribe：消息订阅组件(common)
+<ul>
+<li>openid:复制内容数据（所需数据以键-值对形式提供，格式组件内处理）</li>
+<li>appName:应用名称，以传入的值为准</li>
+<li>templateIds:订阅消息模版id，可多个</li>
+<li>支持事件
+<ol>
+<li>success：订阅成功，参数：暂无</li>
+<li>fail：订阅失败，参数：暂无</li>
+<li>complete：订阅完成，参数：暂无</li>
+</ol>
+</li>
+<li>示例
+<subscribe template-ids="{{['H9odKh8oqnlMSDqngKwozAbk4HyMjN5HcBeObpJ7fuE']}}" openid="" app-name="WeChat_Card" >
+<view>订阅</view>
+</subscribe></li>
+</ul>
+</li>
+<li>subscribe：消息订阅授权提示组件(components)
+<ul>
+<li>templateIds:订阅消息模版id，可多个</li>
+<li>支持事件
+<ol>
+<li>success：订阅成功，参数：暂无</li>
+<li>fail：订阅失败，参数：暂无</li>
+<li>complete：订阅完成，参数：暂无</li>
+</ol>
+</li>
+<li>示例
+<subscribe template-ids="{{['H9odKh8oqnlMSDqngKwozAbk4HyMjN5HcBeObpJ7fuE']}}">
+<view>订阅</view>
+</subscribe></li>
+</ul>
+</li>
+<li>appcode：app二维码页面链接
+<ul>
+<li>citycode:城市</li>
+<li>path:跳转小程序页面路径</li>
+<li>url:跳转网页链接，仅path为空有效</li>
+<li>open-type:跳转类型，同小程序navigator</li>
+<li>支持事件
+<ol>
+<li>success：订阅成功，参数：暂无</li>
+<li>fail：订阅失败，参数：暂无</li>
+<li>complete：订阅完成，参数：暂无</li>
+</ol>
+</li>
+<li>示例
+<appcode citycode="022" url="https://your-domain.example.com/your-landing.html?param1=xxx"></appcode></li>
+</ul>
+</li>
+<li>wxlogin：手机号授权登录组件
+<ul>
+<li>btnstyle：按钮样式</li>
+<li>支持事件
+<ol>
+<li>success：获取手机号成功，参数：暂无</li>
+<li>fail：获取手机号失败，参数：暂无</li>
+</ol>
+</li>
+<li>示例
+<wxlogin>
+<button>微信授权登录</button>
+</wxlogin></li>
+</ul>
+</li>
+<li>sharemenu：分享菜单组件
+<ul>
+<li>属性
+<ol>
+<li>items:菜单列表配置项
+<ul>
+<li>id：菜单项id标识</li>
+<li>label：菜单项标签名</li>
+<li>value：菜单项选项值，待定</li>
+<li>icon：菜单项图标（可选）</li>
+<li>extra：菜单项附加信息
+<ol>
+<li>分享：无</li>
+<li>分享朋友圈：</li>
+</ol>
+<ul>
+<li>citycode：城市编号</li>
+<li>cityname：城市名</li>
+<li>template_id：模版id</li>
+<li>url：点击跳转地址url</li>
+<li>title：标题</li>
+<li>time：时间</li>
+<li>remark：备注</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>style: 菜单样式类型，默认default</li>
+</ol>
+</li>
+<li>支持事件
+<ol>
+<li>confirm：选择菜单项时触发，参数：暂无</li>
+<li>cancel：点击取消时触发，参数：暂无</li>
+<li>close：点击关闭按钮或遮罩层时，参数：暂无</li>
+</ol>
+</li>
+<li>示例
+<sharemenu items="" style="" bindconfirm="" bindcancel="" bindclose="">
+<button>分享</button>
+</sharemenu></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+            
+            
+        </body>
+        </html>

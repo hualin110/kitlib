@@ -1,0 +1,78 @@
+<!--common/copy/copy.wxml-->
+<block wx:if="{{type=='tenyunCopy'}}">
+<view class="detail-copyTy">
+  <view class="above-view">将房源的主要信息复制到剪切板</view>
+  <view class="below-viewTy" bindtap="copyInform">复制房源信息</view>
+</view>
+</block>
+<block wx:elif="{{type =='CguanjiaCopy'}}">
+<view class="detail-copy">
+  <view class="below-view" bindtap="copyInform">复制房源信息</view>
+</view>
+</block>
+<block wx:elif="{{type == 'lijiageCopy'}}">
+  <view class="below-viewLjg">
+    <view class="below-viewLjg below-viewLjg-btn" bindtap="copyInform">⎘</view>
+  </view>
+</block>
+<block wx:elif="{{type =='zfzhushouCopy'}}">
+<view class="detail-copy">
+  <view class="above-view">将房源的主要信息复制到剪切板</view>
+  <view class="below-view" bindtap="copyInform">复制房源信息</view>
+</view>
+</block>
+<block  wx:else>
+  <slot bindtap="copyInform"></slot>
+</block>
+<view class='mask' wx:if='{{showModel}}' bindtap='closeModel' catchtouchmove="stopPageScroll">
+  <view class='modal-box' catchtouchmove="stopPageScroll">
+    <view class="modal-content" catchtap="copyContent">
+      <view class="modal-head">是否将以下信息复制到剪切板</view>
+      <view class="main-content">
+        <view class="modal-title">{{content.title}}</view>
+        <view class="modal-line">
+            <view wx:if="{{content.browse}}">
+            <text class="yellow">已有{{content.browse}}位用户正在关注此房源</text>
+          </view>
+          <view wx:if="{{content.estateName}}">
+            <text>🌟小区：{{content.estateName}}</text>
+          </view>
+          <view wx:elif="{{content.estExtName}}">
+            <text>🌟楼盘：{{content.estExtName}}</text>
+          </view>
+          <view wx:if="{{content.property}}">
+            <text>🎉物业类型：{{content.property}}</text>
+          </view>
+          <view wx:if="{{content.floor}}">
+            <text>🎉楼层：{{content.floor}}</text>
+          </view>
+          <view wx:if="{{content.room||content.hall}}">
+            <text>🔥户型：</text>
+            <text wx:if="{{content.room}}">{{content.room}}</text>
+            <text wx:if="{{content.room}}">室</text>
+            <text wx:if="{{content.hall}}">{{content.hall}}</text>
+            <text wx:if="{{content.hall}}">厅</text>
+          </view>
+          <view wx:if="{{content.area}}">
+            <text wx:if="{{type == 'lijiageCopy'}}">💎面积：{{content.area}}呎</text>
+            <text wx:else>💎面积：{{content.area}}平米</text>
+          </view>
+          <view wx:if="{{content.total}}">
+            <text wx:if="{{type == 'lijiageCopy'}}">👑售價：{{content.total}}$</text>
+            <text wx:else>👑总价：{{content.total}}万</text>
+          </view>
+          <view>
+            <text>👥联系人：{{content.staffName}}</text>
+          </view>
+          <view>
+            <text>💬联系电话：{{content.staffMobile}}</text>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view class='modal-btn-wrapper'>
+      <view class='cancel-btn'  catchtap='copyCancel'>否</view>
+      <view class='confirm-btn' catchtap='copyConfirm'>复制</view>
+    </view>
+  </view>
+</view>

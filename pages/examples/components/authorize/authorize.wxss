@@ -1,0 +1,5 @@
+/* pages/examples/authorize/authorize.wxss */
+.auth {
+    text-align: center;
+    border: 1rpx solid #E21918;
+}

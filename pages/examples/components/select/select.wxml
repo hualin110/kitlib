@@ -1,0 +1,12 @@
+<!--pages/examples/select/select.wxml-->
+<text>默认类型：</text>
+<view class='box'>
+    <select options='{{testSelect.options}}' selectValue='2' bindchange='tabChange'></select>
+</view>
+
+<text>类型：juggle</text>
+<view class='box'>
+    <view class="juggle">
+        <select options='{{testSelect.options}}' type='juggle' selectValue='2' bindchange='tabChange'></select>
+    </view>
+</view>

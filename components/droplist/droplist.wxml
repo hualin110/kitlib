@@ -1,0 +1,13 @@
+<!--components/droplist/droplist.wxml-->
+<view class='container'>
+  <view class='droplist'>
+    <view class='droplist-box' bindtap='onItemTap' data-label='{{label}}'>
+      <view class='main'>
+        <i class="icon iconfont {{icon}}" wx:if="{{icon}}"></i>
+        <text class='label'>{{label}}</text>
+      </view>
+      <i class="top-arrow {{folded == true?'rotate-up':'rotate-down'}}"></i>
+    </view>
+    <slot wx:if="{{folded == true}}"></slot>
+  </view>
+</view>

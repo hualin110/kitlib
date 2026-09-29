@@ -1,0 +1,5 @@
+<!--pages/examples/pricegroup/pricegroup.wxml-->
+<view class="box"  wx:for="{{list}}" wx:for-item="listitem" wx:key="type">
+  <view class='tips'> category={{listitem.type}} </view>
+  <pricegroup category="{{listitem.type}}" selectedValue="{{priceInfo.selected}}" options="{{priceInfo.options}}" custom="{{priceInfo.custom}}" bindchange="groupChange"></pricegroup>
+</view>

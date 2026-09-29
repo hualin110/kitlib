@@ -1,0 +1,4 @@
+<!--pages/examples/common/formreport/formreport.wxml-->
+<formreport>
+  <button>消息推送订阅</button>
+</formreport>

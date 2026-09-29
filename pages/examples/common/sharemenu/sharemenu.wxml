@@ -1,0 +1,9 @@
+<!--pages/examples/sharemenu/sharemenu.wxml-->
+<sharemenu items="{{items}}" custom-style="default" bindconfirm="confirm" bindcancel="cancel" bindclose="close">
+  <view class="system-share">
+    <button class="system-share-btn">
+      <i class="icon iconfont icon-fenxiang"></i>
+      <text>分享</text>
+    </button>
+  </view>
+</sharemenu>

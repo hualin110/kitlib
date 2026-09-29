@@ -1,0 +1,5 @@
+<!--components/webp/webp.wxml-->
+<block>
+<image hidden="{{!loading}}" class="imgstyle" mode="{{mode}}" src="{{defaultImg}}"></image>
+<image hidden="{{loading}}" class="imgstyle" mode="{{mode}}" src="{{url}}" binderror="loadError" bindload='loadSuccess'></image>
+</block>

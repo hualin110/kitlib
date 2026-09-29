@@ -1,0 +1,138 @@
+/* components/actionsheet/actionsheet.wxss */
+.mask{
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  background-color: rgba(0,0,0,0.35);
+}
+
+.container{
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #fff;
+}
+
+.title{
+  color:#333;
+  font-size: 34rpx;
+  text-align: center;
+  line-height: 88rpx;
+}
+
+.btn-container {
+  display: flex;
+  display: -webkit-flex;
+  align-items: stretch;
+  margin: 26rpx 0;
+}
+
+.item-title {
+  font-size: 20rpx;
+  color: #C1C4CC;
+  text-align: center;
+  margin-top: 10rpx;
+}
+
+.scroll-content{
+  display: flex;
+  display: -webkit-flex;
+  /* justify-content: space-between; */
+  align-items: center;
+  flex-wrap:nowrap;
+  margin:0 26rpx;
+  box-sizing: border-box;
+  padding: 46rpx 0;
+}
+
+.tips{
+  color:#B2B2B2;
+  font-size: 20rpx;
+  margin: 36rpx 0;
+  text-align: center;
+}
+
+.item-container{
+  flex:0 none;
+  -webkit-flex:0 none;
+}
+
+.item-image{
+  width:156rpx;
+  height: 150rpx;
+  margin: 0 10rpx;
+  vertical-align: bottom;
+}
+
+.line{
+  height: 2rpx;
+  background-color: #eee;
+}
+
+.sure, .cancel {
+  flex: 1;
+  text-align: center;
+  font-size: 30rpx;
+  padding: 10rpx 0;
+  color: #292630;
+}
+
+.split {
+  width: 2rpx;
+  background-color: #eee;
+}
+
+
+.col-style-container{
+  height: 664rpx;
+  background: #FFFFFF;
+  border-radius: 24rpx 24rpx 0px 0px;
+}
+
+.col-style-container .content {
+  width: 100%;
+  height: 100%;
+}
+
+.col-style-container .scroll-area {
+  width: 100%;
+  height: 100%;
+}
+.col-style-container .scroll-content {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 60rpx 0 60rpx 96rpx;
+  box-sizing: border-box;
+}
+.col-style-container .item-container {
+  width: 260rpx;
+  height: 252rpx;
+  border: 2rpx solid #999999;
+  border-radius: 4rpx;
+  margin: 0 0 32rpx 0;
+}
+.col-style-container .item-container:nth-child(odd){
+  margin-right: 32rpx;
+} 
+.col-style-container .item-container.selected {
+  border: 4rpx solid #F0B80E;
+  width: 256rpx;
+  height: 248rpx;
+}
+.col-style-container .item-image {
+  display: block;
+  width: 208rpx;
+  height: 138rpx;
+  margin: 28rpx auto;
+}
+.col-style-container .item-txt {
+  width: 100%;
+  font-size: 26rpx;
+  color: #333333;
+  line-height: 40rpx;
+  text-align: center;
+}

@@ -1,0 +1,14 @@
+<!--pages/examples/filtergroup/filtergroup.wxml-->
+<view class="filtergroup-container">
+  <view wx:for="{{list}}" wx:for-item="listitem"  wx:key="type">
+    <view class='tips'> category={{listitem.type}} </view>
+    <block wx:key="id" wx:for="{{otherInfo}}" wx:for-item="gItem">
+        <filtergroup category="{{listitem.type}}" selectedValue="{{gItem.selected}}" wx:if="{{gItem.id==='Area'}}" title="{{gItem.name}}" options="{{gItem.options}}" bindMinChange="areaMinChange" bindMaxChange="areaMaxChange" bindchange="groupChange" min="{{areaMin}}" max="{{areaMax}}" custom="{{listitem.custom}}"></filtergroup>
+    </block>
+  </view>
+    <view class="btn-container">
+      <view class="reset-btn" bindtap="moreResetTap">重置</view>
+      <view class="sure-btn" bindtap="moreSureTap">确定</view>
+    </view>
+</view>
+

@@ -1,0 +1,13 @@
+/* common/formreport/formreport.wxss */
+.submit-btn{
+  background-color: rgba(0,0,0,0);
+  border: 0 none;
+  box-shadow: 0 none;
+  border-radius: 0 none;
+  padding: 0;
+  margin: 0;
+  display: initial;
+  line-height: inherit;
+  color:inherit;
+  text-align: inherit;
+}

@@ -1,0 +1,8 @@
+<!--pages/examples/webp/webp.wxml-->
+<webp model="aspectFill" imgstyle="head-pic" src="{{hasPhoto?'https://picsum.photos/id/1015/450/320':''}}" defaultImg="" width="360" height="260" pattern="wxh_c"></webp>
+<view class="weui-cell weui-cell_switch">
+  <view class="weui-cell__bd">有头像显示头像,无头像显示默认头像</view>
+  <view class="weui-cell__ft">
+    <switch checked bindchange="switchChange" />
+  </view>
+</view>

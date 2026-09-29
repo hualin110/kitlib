@@ -1,0 +1,121 @@
+/* common/copy/copy.wxss */
+/* 房源信息弹出框 */
+.detail-copy{
+  line-height: 64rpx;
+  font-size: 13px;
+  color: #F0B80E;
+  letter-spacing: 0.26px;
+  border: 1rpx solid rgba(151, 151, 151, .15);
+  border-radius: 4rpx;
+  text-align: center;
+  display: flex;
+}
+.detail-copyTy{
+  line-height: 64rpx;
+  font-size: 13px;
+  color: #FE7305;
+  letter-spacing: 0.26px;
+  border: 1rpx solid rgba(151, 151, 151, .15);
+  border-radius: 4rpx;
+  text-align: center;
+  display: flex;
+}
+.above-view{
+  flex: 2
+}
+.below-view{
+  color: #fff;
+  background: #F0B80F;
+  border-radius: 4rpx;
+  flex: 1;
+}
+.below-viewTy{
+  color: #fff;
+  background: #FE7305;
+  border-radius: 4rpx;
+  flex: 1;
+}
+.mask{
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0,0,0,0.35);
+  z-index: 500;
+}
+.modal-btn-wrapper{
+  margin-top: 34rpx;
+  display: flex;
+  flex-direction: row;
+  height: 100rpx;
+  line-height: 100rpx;
+  border-top: 2rpx solid rgba(7,17,27,0.1);
+}
+.modal-box{
+  position: fixed;
+  left: 50%;
+  top: 150rpx;
+  transform: translate(-50%,0);
+  width: 640rpx;
+  background-color: #fff;
+  border-radius: 12rpx;
+  z-index: 501;
+}
+.modal-head{
+  line-height: 140rpx;
+  margin: 0 20rpx;
+  border-bottom: 1rpx solid #eee;
+  font-size: 40rpx;
+  letter-spacing: 0.48rpx;
+  text-align: center;
+}
+.modal-title{
+  margin: 30rpx 60rpx;
+  font-size: 30rpx;
+}
+.main-content{
+  color: #333333;
+  letter-spacing: 0.36px;
+  flex: 1;
+  height: 100%;
+  overflow-y: hidden; 
+}
+.modal-line{
+  line-height: 50rpx;
+  font-size: 14px;
+  margin: 0 50rpx 0 140rpx;
+  text-align: left;
+}
+.cancel-btn, .confirm-btn{
+  flex: 1;
+  height: 100rpx;
+  line-height: 100rpx;
+  text-align: center;
+  font-size: 34rpx;
+}
+.cancel-btn{
+  color: #666;
+  border-right: 2rpx solid rgba(7,17,27,0.1);
+}
+.yellow{
+  color: #EDB50C;
+}
+.below-viewLjg {
+  width: 108rpx;
+  height: 108rpx;
+}
+
+.below-viewLjg-btn{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 60rpx;
+  color: #666;
+  border: 2rpx solid #eee;
+  border-radius: 8rpx;
+  background: #fafafa;
+}

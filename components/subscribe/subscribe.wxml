@@ -1,0 +1,58 @@
+<!--component/subscribe/subscribe.wxml-->
+<!-- 模态弹框授权样式 -->
+<wxs src="/wxs/const.wxs" module="const"/>
+<block wx:if="{{type == 'modalBox'}}">
+  <view class="module-modal" wx:if="{{isShowModal && isPermission}}" catchtap="closeToast" catchtouchmove="stopPageScroll">
+    <view class="modal-bg">
+      <view class="modal-box" catchtap="bindToast">
+        <view class="title">需要您的授权</view>
+        <view class="content">
+          <text class="hint-content">为了给您提供更优质的服务，需要您的授权。</text>
+          <text class="hint-content">请前往授权，并在稍后的提示中依次点击“总是”和“允许”</text>
+        </view>
+        <view class="modal-img">
+          <view class="modal-img-placeholder">示例图</view>
+        </view>
+        <view class="button" bindtap="sureToast">
+          <subscribe template-ids="{{templateIds}}" openid="{{openid}}" app-name="{{const.CUR_PLATFORM}}" bindsuccess="loadSuccess" bindfail="loadFail" bindcomplete="loadComplete" ext-wrapper="subscribe">
+            <view class="modal-btn-box" bindtap="bindCompleteAuth">
+              前往授权
+            </view>
+          </subscribe>
+        </view>
+        <view class="modal-btn-close" catchtap="closeToast">稍后提示</view>
+      </view>
+    </view>
+  </view>
+</block>
+
+<!-- 页面ui授权样式 -->
+<block wx:elif="{{type == 'normalBox'}}">
+  <view class="subscribe-padding">
+    <view class="subscribe-content">
+      <subscribe template-ids="{{templateIds}}" openid="{{openid}}" app-name="{{const.CUR_PLATFORM}}" bindsuccess="loadSuccess" bindfail="loadFail" bindcomplete="loadComplete" ext-wrapper="subscribe">
+        <view class="subscribe-btn" bindtap="bindCompleteAuth">立即享有</view>
+      </subscribe>
+    </view>
+  </view>
+</block>
+<!-- 找房助手新版ui样式 -->
+<block wx:elif="{{type == 'CguanjianormalBox'}}">
+    <view class="subscribe-padding">
+        <view class="subscribe-contentzf">
+            <subscribe template-ids="{{templateIds}}" openid="{{openid}}" app-name="{{const.CUR_PLATFORM}}" bindsuccess="loadSuccess" bindfail="loadFail" bindcomplete="loadComplete" ext-wrapper="subscribe">
+                <view class="subscribe-btnzf" bindtap="bindCompleteAuth">立即享有</view>
+            </subscribe>
+        </view>
+    </view>
+</block>
+<!-- 滕云页面ui授权样式 -->
+<block wx:elif="{{type == 'normalBoxTenyun'}}">
+  <view class="subscribe-padding">
+    <view class="subscribe-content">
+      <subscribe template-ids="{{templateIds}}" openid="{{openid}}" app-name="{{const.CUR_PLATFORM}}" bindsuccess="loadSuccess" bindfail="loadFail" bindcomplete="loadComplete" ext-wrapper="subscribe">
+        <view class="subscribe-btn" bindtap="bindCompleteAuth">立即享有</view>
+      </subscribe>
+    </view>
+  </view>
+</block>

@@ -1,0 +1,38 @@
+/* pages/examples/filtergroup/filtergroup.wxss */
+.filtergroup-container{
+  position: relative;
+  padding-bottom: 200rpx;
+}
+.btn-container{
+  display: flex;
+  display: -webkit-flex;
+  margin:26rpx 30rpx;
+  position: absolute;
+  left:0;
+  right:0;
+  bottom: 0;
+}
+.reset-btn,.sure-btn{
+  text-align: center;
+  flex: 1;
+  line-height: 80rpx;
+  font-size: 32rpx;
+}
+.reset-btn{
+  color:#E95533;
+  border: 1rpx solid #E95533;
+  background-color:#fff;
+  margin-right: 30rpx;
+}
+.sure-btn{
+  color: #fff;
+  background-color:#E95533;
+}
+.tips{
+  height: 30rpx;
+  padding:0 20rpx;
+  color: #333;
+  line-height: 30rpx;
+  font-size: 24rpx;
+
+}

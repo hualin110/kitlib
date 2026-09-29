@@ -1,0 +1,5 @@
+{
+  "usingComponents": {
+    "appcode":"/components/appcode/appcode"
+  }
+}

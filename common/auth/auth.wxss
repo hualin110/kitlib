@@ -1,0 +1,59 @@
+/* common/auth/auth.wxss */
+/* @import "/styles/svgs.wxss"; */
+.mask{
+  position: fixed;
+  top:0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color:rgba(0,0,0, 0.35);
+  z-index: 1000;
+}
+.close-btn{
+  position: relative;
+  text-align: right;
+  margin-right: 37rpx;
+  top:31rpx;
+}
+.icon-guanbi{
+  font-size: 40rpx;
+}
+.wechat-login{
+  position: fixed;
+  background-color: #fff;
+  left:0;
+  right: 0;
+  bottom: env(safe-area-inset-bottom);
+  z-index: 1000;
+  padding-bottom: 48px;
+}
+.wechat-content{
+  padding: 34rpx 76rpx;
+}
+.caption-title{
+  display: flex;
+  display: -webkit-flex;
+  align-items: center; 
+}
+.caption-label{
+  font-size: 24rpx;
+  color:#B2B2B2;
+  margin:0 12rpx;
+}
+.line{
+  height: 1px;
+  background-color: #eee;
+  flex: 1;
+}
+.login-btn{
+  background-color: #49C166 ;
+  color:#fff;
+  margin:60rpx 0;
+}
+.wechat-icon{
+  font-size: 52rpx;
+	line-height: 52rpx;
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 30rpx;
+}

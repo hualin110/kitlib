@@ -1,0 +1,4 @@
+<!--components/applink/applink.wxml-->
+<button class='btnstyle' open-type='launchApp' app-parameter='{{appParameter}}' binderror='errorHandler' bindtap='gotoApp' data-title='{{title}}' data-index='{{index}}'>
+  <slot></slot>
+</button>

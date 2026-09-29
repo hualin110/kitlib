@@ -1,0 +1,2 @@
+<!--pages/examples/common/zone-tree/zone-tree.wxml-->
+<zone-tree category="{{category}}" source="{{source}}" content-types="{{fieldId}}" query="{{query}}" data-id="{{id}}" buttons="{{buttons}}" visible="{{visible}}"></zone-tree>

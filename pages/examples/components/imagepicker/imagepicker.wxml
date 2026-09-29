@@ -1,0 +1,6 @@
+<view class="image-btn">
+  <imagepicker urls="{{imgUrls}}" bindsuccess="loadSuccess" bindfail="loadFail" bindcomplete="loadComplete" ></imagepicker>
+  <imagepicker urls="{{imgUrls}}" bindsuccess="loadSuccess" bindfail="loadFail" bindcomplete="loadComplete" type="lijiage">
+    <view class="detail-save-ljgpic">保存房源图</view>
+  </imagepicker>
+</view>

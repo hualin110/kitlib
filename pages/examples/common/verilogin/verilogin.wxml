@@ -1,0 +1,2 @@
+<!--pages/examples/common/verilogin/verilogin.wxml-->
+<verilogin bindsuccess="loginComplete" bindcancel="loginCancel"></verilogin>

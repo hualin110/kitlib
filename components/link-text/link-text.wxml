@@ -1,0 +1,13 @@
+<!--components/link-text/link-text.wxml-->
+<view class="link-container">
+  <view class="privacy-txt dib">
+    <block wx:for="{{data[0]}}" wx:key="item">
+      <text>{{data[0][index]}}</text>
+      <block wx:if="{{data[index+1]&&data[index+1][0]&&data[index+1][0][1]}}">
+        <mynavigator wx:if="{{data[index+1][1]}}" class="privacy-link dib" url="{{data[index+1][1]}}" open-type="navigate">{{data[index+1][0][1]}}</mynavigator>
+        <text wx:else class="privacy-link dib">{{data[index+1][0][1]}}</text>
+      </block>
+    </block>
+  </view>
+  <text class="ivm"></text>
+</view>

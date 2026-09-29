@@ -1,0 +1,4 @@
+<!--common/wxlogin/wxlogin.wxml-->
+<button wx:if='{{ready}}' class='btnstyle' open-type="getPhoneNumber" bindgetphonenumber="getPhoneNumber">
+  <slot></slot> 
+</button>

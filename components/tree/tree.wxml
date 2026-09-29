@@ -1,0 +1,14 @@
+<!--components/tree/tree.wxml-->
+<view class="container {{category}}">
+  <block wx:for="{{showTreeData}}" wx:key="id" wx:for-item="groupItem" wx:for-index="idx">
+    <view class="group-col {{idx===0?navMode:''}}">
+      <scroll-view class="group-scroll" scroll-y="{{true}}" enable-passive="{{true}}">
+        <block wx:for="{{groupItem.children}}" wx:key="id">
+          <view class="col-item {{item.selected?'active':''}}" bind:tap="onTapItem" data-idx="{{idx}}" data-index="{{index}}" data-item="{{item}}" data-parent="{{groupItem}}">
+            <text>{{item.label}}</text>
+          </view>
+        </block>
+      </scroll-view>
+    </view>
+  </block>
+</view>

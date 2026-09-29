@@ -1,0 +1,28 @@
+.icon-fenxiang{
+  font-size: 36rpx;
+  color: #333;
+}
+.system-share button{
+  width: 136rpx;
+  line-height: 30rpx;
+  padding: 14rpx 0;
+  margin-right: 0;
+  background: #EEEEEE;
+  border-radius: 27rpx 0 0 27rpx;
+  font-weight: normal;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+.system-share button::after {
+  border: none;
+}
+.system-share .icon-fenxiang{
+  font-size: 36rpx;
+  color: #333;
+}
+.system-share text{
+  font-size: 26rpx;
+  color: #666;
+}

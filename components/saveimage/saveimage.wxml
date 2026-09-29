@@ -1,0 +1,6 @@
+<!--components/saveimage/saveimage.wxml-->
+<view>
+<image bindload='imgLoad' binderror='imgError' src='{{url}}' mode='aspectFit' class='img' bindtap='previewImg'></image>
+<canvas class='img' canvas-id='imgCanvas'></canvas>
+<button wx:if='{{ready}}' bindtap='saveimage'>保存</button>
+</view>

@@ -1,0 +1,68 @@
+/* common/qrcode/qrcode.wxss */
+@import "/styles/icon.wxss";
+.mask {
+	position: fixed;
+	top: 0;
+	width: 100%;
+	height: 100%;
+  background-color: rgba(0,0,0,0.35);
+	left: 0;
+	z-index:99;
+}
+.modal-box {
+	width: 584rpx;
+	height: 690rpx;
+	background: #fff;
+	border-radius: 24rpx;
+	position: fixed;
+	top: 50%;
+	left: 50%;
+	transform:translate(-50%,-50%);
+	padding: 32rpx;
+	z-index:99;
+}
+.modal-content {
+	float: right;
+}
+.modal-img {
+	text-align: center;
+	margin-top: 50rpx;
+}
+.modal-img image{
+	width: 396rpx;
+	height: 396rpx;
+}
+.modal-text {
+	text-align: center;
+	margin-top: 48rpx;
+}
+.modal-btn-wrapper {
+	display: flex;
+	margin-top: 48rpx;
+}
+.cancel-btn {
+	flex: 1;
+	text-align: center;
+	background: #E8F6FF;
+	border-radius: 8rpx;
+	border: 1rpx solid #106FC4;
+	height: 96rpx;
+	line-height: 96rpx;
+	color: #106FC4;
+	margin-right: 24rpx;
+}
+.confirm-btn {
+	flex: 1;
+	text-align: center;
+	width: 264rpx;
+	height: 96rpx;
+	background: #0272BA;
+	border-radius: 8rpx;
+	line-height: 96rpx;
+	color: #fff;
+}
+.icon-guanbi {
+	height: 28rpx;
+	width: 28rpx;
+	color: #ccc;
+}

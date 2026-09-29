@@ -1,0 +1,33 @@
+<!--common/login/login.wxml-->
+<wxs module="const" src="./../../wxs/const.wxs"></wxs>
+<view wx:if="{{ready}}" class="loginContainer {{loginType?'quickLogin':'login'}}">
+  <verilogin wx:if='{{loginType}}' bindsuccess="loginComplete" bindcancel="loginCancel"></verilogin>
+  <view wx:else>
+    <view class="logo-container">
+      <view class="logo-image logo-placeholder">K</view>
+    </view>
+    <view class="wechat-login">
+      <wxlogin wx:if="{{agreed}}" btnstyle="login-btn" bindsuccess="loginComplete" bindfail="loginFail">
+        <text>快捷登录</text>
+        <text class="ivm"></text>
+      </wxlogin>
+      <button wx:else class="login-btn" data-type="{{0}}" bindtap="onLoginTap">
+        <text>快捷登录</text>
+        <text class="ivm"></text>
+      </button>
+    </view>
+    <view class="veri-login">
+      <button class="login-btn" data-type="{{1}}" bindtap="onLoginTap">
+        <i class="iconfont icon-shoujihao veri-icon"></i>
+        <text>手机号登录</text>
+        <text class="ivm"></text>
+      </button>
+    </view>
+    <view class="agreement" bindtap="agreePrivacy">
+      <radiobutton class="privacy-select dib vm" type="agree" selected="{{agreed}}"></radiobutton>
+      <view class="dib vm">我已阅读并同意<mynavigator class="privacy-link dib" url="/pages/wshare/wshare?return_url={{agreementUrl}}" open-type="navigate" catchtap="preventAgree">《用户使用协议》</mynavigator>及<mynavigator class="privacy-link dib" url="/pages/wshare/wshare?return_url={{privacyUrl}}" open-type="navigate" catchtap="preventAgree">《隐私政策》</mynavigator>
+      </view>
+      <view class='ivm'></view>
+    </view>
+  </view>
+</view>

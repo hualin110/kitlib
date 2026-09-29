@@ -1,0 +1,29 @@
+<!--pages/examples/common/login-link/login-link.wxml-->
+<view class="page">
+  <view class="section">
+    <view class="section-title">授权模式（mode = authorize）</view>
+    <login-link
+      url=""
+      mode="authorize"
+      data-title="login-link-authorize"
+      data-index="0"
+      bindsuccess="onSuccess"
+      bindfail="onFail">
+      <view class="link-btn">授权手机号</view>
+    </login-link>
+  </view>
+
+  <view class="section">
+    <view class="section-title">登录页模式（mode = loginpage）</view>
+    <view class="section-note">开源版不再内置 passport 中转页。请提供自己的登录页路径或改造为 wxlogin 授权模式。</view>
+    <login-link
+      url="/pages/your-login/your-login"
+      mode="loginpage"
+      data-title="login-link-loginpage"
+      data-index="1"
+      bindsuccess="onSuccess"
+      bindfail="onFail">
+      <view class="link-btn">前往登录页（请替换 url）</view>
+    </login-link>
+  </view>
+</view>

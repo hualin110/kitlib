@@ -1,0 +1,18 @@
+<!--common/conditional-link/conditional-link.wxml-->
+<wxs module="condition">
+  module.exports = {
+    requestTelephoneAuthorize: "requestTelephoneAuthorize",
+    requestLogin: "requestLogin",
+  }
+</wxs>
+<view class="link-container">
+  <login-link wx:if="{{required===condition.requestTelephoneAuthorize}}" url="{{url}}" mode="authorize" bindsuccess="loginComplete" bindfail="loginFail" model:logined="{{logined}}" data-title="{{dataTitle}}" data-index="{{dataIndex}}">
+    <slot></slot>
+  </login-link>
+  <login-link wx:elif="{{required===condition.requestLogin}}" url="{{url}}" mode="loginpage" bindsuccess="loginComplete" bindfail="loginFail" data-title="{{dataTitle}}" data-index="{{dataIndex}}">
+    <slot></slot>
+  </login-link>
+  <mynavigator wx:else url="{{url}}" open-type="navigate" data-title="{{dataTitle}}" data-index="{{dataIndex}}">
+    <slot></slot>
+  </mynavigator>
+</view>

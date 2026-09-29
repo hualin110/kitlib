@@ -1,0 +1,7 @@
+/* pages/examples/range/range.wxss */
+.split{
+  height: 2rpx;
+  background-color: #eee;
+  margin: 40rpx 0;
+  overflow: hidden;
+}

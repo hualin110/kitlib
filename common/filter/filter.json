@@ -1,0 +1,13 @@
+{
+  "component": true,
+  "usingComponents": {
+    "filter-result":"./../../components/filter-result/filter-result",
+    "filter-panel":"./../filter-panel/filter-panel",
+    "zone-tree":"./../zone-tree/zone-tree",
+    "pricegroup":"/components/pricegroup/pricegroup",
+    "typegroup":"/components/typegroup/typegroup",
+    "ordergroup":"/components/ordergroup/ordergroup",
+    "filtergroup":"/components/filtergroup/filtergroup",
+    "multifiltergroup":"/components/multifiltergroup/multifiltergroup"
+  }
+}

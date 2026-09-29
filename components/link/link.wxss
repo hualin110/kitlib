@@ -1,0 +1,21 @@
+/* components/link/link.wxss */
+
+.link-wrap {
+  word-break: break-all;
+}
+
+.link {
+  /* text-decoration:underline; */
+  display: inline;
+  font-size: 28rpx;
+  color: #0c6ee2;
+  word-break: break-all;
+}
+
+.text {
+  /* color:#fff; */
+  display: inline;
+  font-size: 28rpx;
+  white-space: normal;
+  word-break: break-all;
+}

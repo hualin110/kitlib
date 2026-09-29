@@ -1,0 +1,236 @@
+/* components/modal/modal.wxss */
+/* 基础样式 */
+.module-modal {
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 555;
+}
+
+.mask {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.75);
+}
+
+.modal-bg {
+  margin-top: 390rpx;
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, 0);
+  -webkit-transform: translate3d(-50%, 0);
+}
+
+.modal-box {
+  width: 600rpx;
+  background-color: #fff;
+  border-radius: 6rpx;
+}
+
+.modal-box .title {
+  font-size: 36rpx;
+  color: #000;
+  text-align: center;
+  padding-top: 34rpx;
+}
+
+.modal-box .content {
+  font-size: 30rpx;
+  color: #999;
+  text-align: center;
+  margin-top: 18rpx;
+  padding: 0 50rpx;
+}
+
+.modal-box .no-title {
+  padding-top: 50rpx;
+}
+
+.modal-box .button {
+  display: flex;
+  height: 98rpx;
+  margin-top: 22rpx;
+}
+
+.modal-box .modal-btn-box {
+  position: relative;
+  flex: 1;
+  border-top: 2rpx solid #eee;
+  text-align: center;
+  line-height: 98rpx;
+  font-size: 36rpx;
+  vertical-align: middle;
+}
+
+.modal-box .split {
+  border-right: 2rpx solid #eee;
+}
+
+/* 授权手机号弹框样式 */
+.auth-phone,
+.title-input {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  z-index: 555;
+}
+
+.auth-phone .mask,
+.title-input .mask {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.auth-phone .modal-bg {
+  margin-top: 390rpx;
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, 0);
+  -webkit-transform: translate3d(-50%, 0);
+}
+
+.title-input .modal-bg {
+  margin-top: 390rpx;
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, 0);
+  -webkit-transform: translate3d(-50%, 0);
+}
+
+.auth-phone .modal-box,
+.title-input .modal-box {
+  width: 560rpx;
+  height: auto;
+  background-color: #fff;
+  border-radius: 16rpx;
+}
+
+.auth-phone .title,
+.title-input .title {
+  font-size: 36rpx;
+  color: #333;
+  text-align: center;
+  padding-top: 50rpx;
+}
+
+.auth-phone .content {
+  font-size: 28rpx;
+  color: #333;
+  letter-spacing: 0.34rpx;
+  margin-top: 0;
+  padding: 40rpx;
+}
+
+.auth-phone .button,
+.title-input .button {
+  display: flex;
+  height: 110rpx;
+  margin-top: 22rpx;
+}
+
+.auth-phone .modal-btn-box,
+.title-input .modal-btn-box {
+  position: relative;
+  flex: 1;
+  border-top: 2rpx solid #eee;
+  text-align: center;
+  line-height: 110rpx;
+  font-size: 36rpx;
+  letter-spacing: 0.42rpx;
+  vertical-align: middle;
+}
+
+.auth-phone .modal-btn-close,
+.title-input .modal-btn-close {
+  color: #ACACAC;
+}
+
+.auth-phone .modal-btn-sure,
+.title-input .modal-btn-sure {
+  color: #F0B80E;
+}
+
+.title-input .symbol {
+  color: red;
+}
+
+.title-input .title {
+  color: #151515;
+  font-size: 36rpx;
+}
+
+.title-input .content {
+  font-size: 28rpx;
+  color: #333;
+  letter-spacing: 0.34rpx;
+  margin-top: 0;
+  padding: 20rpx;
+}
+
+.vertical-modal {}
+.vertical-modal .modal-bg{
+  margin-top: 244rpx;
+}
+
+.vertical-modal .modal-box{
+  width: auto;
+  border-radius: 16rpx;
+}
+
+.vertical-modal .modal-box .title {
+  color: #333;
+  font-size: 34rpx;
+  font-weight: 600;
+  padding-top: 68rpx;
+}
+
+.vertical-modal .modal-box .content {
+  width: 554rpx;
+  font-size: 30rpx;
+  color: #333;
+  margin-top: 42rpx;
+  line-height: 50rpx;
+}
+
+.vertical-modal .modal-box .split {
+  /* border-right: 2rpx solid #eee; */
+  display: none;
+}
+
+.vertical-modal .modal-box .button {
+  display: flex;
+  height: auto;
+  margin-top: 70rpx;
+  flex-direction: column;
+}
+
+.vertical-modal .modal-box .modal-btn-box {
+  position: relative;
+  /* flex: 1; */
+  width: 476rpx;
+  height: 100rpx;
+  margin:0 auto;
+  /* border-top: 2rpx solid #eee; */
+  border-top:0 none;
+  text-align: center;
+  line-height: 98rpx;
+  font-size: 36rpx;
+  vertical-align: middle;
+  border-radius: 10rpx;
+}
+
+.vertical-modal .modal-box .modal-btn-box.modal-btn-close{
+  color: #333;
+  font-size: 34rpx;
+}
+
+.vertical-modal .modal-box .modal-btn-box.modal-btn-sure{
+  color: #fff;
+  font-size: 34rpx;
+  background: linear-gradient(360deg, #EDB50C 0%, #FAC216 100%);
+}

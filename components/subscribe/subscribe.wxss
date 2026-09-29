@@ -1,0 +1,138 @@
+/* component/subscribe/subscribe.wxss */
+.module-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 555;
+  }
+  
+  .modal-bg {
+  margin-top: 160rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  }
+  
+  .modal-box {
+    background-color: #fff;
+    border-radius: 12rpx;
+    padding: 0 35rpx 34rpx;
+    margin: 0 50rpx;
+    text-align: center;
+  }
+  
+  .modal-box .title {
+    line-height: 108rpx;
+    font-size: 40rpx;
+    font-weight: bold;
+    color: #333;
+    letter-spacing: 0.48rpx;
+    border-bottom: 1rpx solid #eee;
+  }
+  
+  .modal-box .content {
+    line-height: 32rpx;
+    font-size: 22rpx;
+    color: #999;
+    letter-spacing: 0.26rpx;
+    margin-top: 18rpx;
+  }
+  .modal-box .content .hint-content{
+    display: inline-block;
+  }
+  .modal-box .modal-img{
+    width: 100%
+  }
+  .modal-box .modal-img .modal-img-photo{
+    width: 100%;
+  }
+  .modal-box .modal-img .modal-img-placeholder{
+    width: 100%;
+    height: 240rpx;
+    background: #f5f5f5;
+    border-radius: 8rpx;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #bbb;
+    font-size: 28rpx;
+    letter-spacing: 4rpx;
+  }
+  .modal-box .button {
+    line-height: 88rpx;
+    font-size: 34rpx;
+    color: #FFFFFF;
+    letter-spacing: 0.4rpx;
+    background: #04C160;
+    border-radius: 4rpx;
+    margin: 0 0 30rpx 0;
+    border: 4rpx solid rgba(5,5,5,0.08);
+  }
+  
+  .modal-box .modal-btn-close {
+    font-size: 24rpx;
+    color: #999;
+    letter-spacing: 0.28rpx;
+  }
+  
+  
+  .subscribe-content{
+    height: 102rpx;
+    border-radius: 5px 5px 0 0;
+    position: relative;
+    overflow: hidden;
+  }
+  .subscribe-contentzf{
+    height: 400rpx;
+    border-radius: 5px 5px 0 0;
+    position: relative;
+    /* overflow: hidden; */
+    top: -85rpx;
+  }
+  .subscribe-content-img{
+    width: 100%;
+    height: 100%;
+  }
+  .subscribe-text{
+    font-family: PingFangSC-Medium;
+    font-size: 26rpx;
+    color: #FFFFFF;
+    letter-spacing: 0;
+    position: absolute;
+    left: 24rpx;
+    top: 50%;
+    transform: translate(0%, -50%);
+  }
+  .subscribe-btn{
+    width: 176rpx;
+    line-height: 60rpx;
+    letter-spacing: 0.17rpx;
+    text-align: center;
+    font-size: 28rpx;
+    color: #FCB827;
+    border-radius: 4rpx;
+    border: 2rpx solid #FCB827;
+    background: #fff;
+    position: absolute;
+    right: 24rpx;
+    top: 50%;
+    transform: translate(0%, -50%);
+  }
+  .subscribe-btnzf {
+    width: 155rpx;
+    line-height: 60rpx;
+    letter-spacing: 0.17rpx;
+    text-align: center;
+    font-size: 26rpx;
+    color: #FCB827;
+    border-radius: 55rpx;
+    border: 2rpx solid #FCB827;
+    background: #fff;
+    position: absolute;
+    right: 24rpx;
+    top: 21%;
+    transform: translate(0%, -50%);
+  }

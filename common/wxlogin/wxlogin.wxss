@@ -1,0 +1,2 @@
+/* common/wxlogin/wxlogin.wxss */
+/* 按钮样式通过 external class（btnstyle 等）由使用方注入，本文件无独立样式 */

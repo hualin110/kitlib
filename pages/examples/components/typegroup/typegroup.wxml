@@ -1,0 +1,4 @@
+<view   wx:for="{{list}}" wx:for-item="listitem" wx:key="type">
+  <view class='tips'> category={{listitem.type}} </view>
+  <typegroup category="{{listitem.type}}" selectedValue="{{typeInfo.selected}}" options="{{typeInfo.options}}" bindchange=""></typegroup>
+</view>

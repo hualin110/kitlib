@@ -1,0 +1,47 @@
+<!-- <subscribe template-ids="{{tempIds}}" openid="{{openid}}" app-name="WeChat_Card" bindsuccess="loadSuccess" bindfail="loadFail" bindcomplete="loadComplete" ext-wrapper="subscribe">
+  <view class="subscribe-content">
+    <view class="subscribe-text">
+      <view><i class="icon iconfont icon-tuijian"></i></view>
+      <view class="subscribe-title">
+        <view>经纪人为您精准推荐房源</view>
+        <view>隐私保护,只通过微信服务通知进行推荐</view>
+      </view>
+    </view>
+    <view class="subscribe-btn" bindtap="subscribe">
+      同意推荐
+    </view>
+  </view>
+</subscribe> -->
+<!-- <view class="title">subscribe组件两种样式类型</view> -->
+<view class="title">type:modalBox</view>
+<button bindtap="showModalBox">modalBox样式显示</button>
+
+<view>type:normalBox</view>
+<view class="subscribe-new-padding">
+    <subscribe type="normalBox" template-ids="{{tempIds}}"bindsuccess="loadSuccess" bindfail="loadFail" bindcomplete="loadComplete">
+    </subscribe>
+  <!-- </view> -->
+</view>
+<view class="subscribe-new-padding" wx:if="{{showModalBox}}">
+    <subscribe type="modalBox" template-ids="{{tempIds}}"  bindsuccess="loadSuccess" bindfail="loadFail" bindcomplete="loadComplete">
+    </subscribe>
+  <!-- </view> -->
+</view>
+
+<view>type:normalBoxTenyun</view>
+<view class="subscribe-new-padding">
+    <subscribe type="normalBoxTenyun" template-ids="{{tempIds}}" bindsuccess="loadSuccess" bindfail="loadFail" bindcomplete="loadComplete">
+    </subscribe>
+  <!-- </view> -->
+</view>
+<view>type:CguanjianormalBox</view>
+<view class="subscribe-new-paddings">
+    <subscribe type="CguanjianormalBox" template-ids="{{tempIds}}" bindsuccess="loadSuccess" bindfail="loadFail" bindcomplete="loadComplete">
+    </subscribe>
+  <!-- </view> -->
+</view>
+<view class="subscribe-new-paddings">
+    <subscribe type="CguanjianormalBox" template-ids="{{tempIds}}" bindsuccess="loadSuccess" bindfail="loadFail" bindcomplete="loadComplete" TagTitle='必看好房'>
+    </subscribe>
+  <!-- </view> -->
+</view>

@@ -1,0 +1,4 @@
+<!--common/subscribe/subscribe.wxml-->
+<view class="ext-wrapper" bindtap="subscribe"> 
+  <slot></slot> 
+</view> 

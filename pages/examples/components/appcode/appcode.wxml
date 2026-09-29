@@ -1,0 +1,2 @@
+<!--pages/examples/appcode/appcode.wxml-->
+<appcode wx:for="{{appcodes}}" wx:key="title" logo="{{item.logo}}" url="{{item.url}}" title="{{item.title}}" desc="{{item.desc}}" btn-txt="{{item.btnTxt}}"></appcode>

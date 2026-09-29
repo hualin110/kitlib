@@ -1,0 +1,38 @@
+<!--common/imagepicker/imagepicker.wxml-->
+<view class="detail-save-ljgpic" bindtap="saveHouse" wx:if="{{type == 'lijiage' || type == 'cguanjia'}}">
+  <slot></slot>
+</view>
+<view class="detail-save-pic" wx:else>
+  <view bindtap="saveHouse">保存房源图</view>
+</view>
+<view class="mask" wx:if="{{showModel}}" bindtap="closeModel" catchtouchmove="stopPageScroll">
+  <view class="mask-content" catchtap="holdModel" catchtouchmove="stopPageScroll">
+    <view class="img-title">请选择要保存的房源图</view>
+    <view class="img-box" >
+      <scroll-view class="clearf" scroll-y="{{true}}">
+        <block wx:for="{{urls}}" wx:key="key">
+        <view class="img-content" catchtap="selectImg" data-url="{{item.url}}" data-serial="{{item.serial}}">
+          <view class="img-serial" wx:if="{{item.selected}}">{{item.serial}}</view>
+          <view class="img-model" wx:if="{{item.selected}}"></view>
+          <webp class="webp-img" src="{{item.url}}" data-image="{{item.url}}" defaultImg=""></webp>
+        </view>
+      </block>
+      </scroll-view>
+    </view>
+    <!-- 下载进度 -->
+
+    <view class="down-progress" wx:if="{{isDownload}}">
+      <view class="progress-content">
+        <view class="progress-crial">
+          <progress class="progress-line" percent="{{percent}}" show-info="{{false}}" active='{{isDownload}}' active-mode="forwards" duration="10" stroke-width="70" activeColor='#F0B80E' backgroundColor='#fff'/> 
+          <view class="progress-num">{{progressNum}}%</view>
+        </view>
+      </view>
+      <view class="save-loading">保存中···</view>
+    </view>
+    
+    <view class="save-btn">
+      <authorize scope="scope.writePhotosAlbum" desc="同意此应用访问你的相册" title="保存" bindsuccess="saveImage" bindfail="bindfail"></authorize>
+    </view>
+  </view>
+</view>

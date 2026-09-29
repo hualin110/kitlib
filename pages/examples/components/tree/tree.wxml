@@ -1,0 +1,2 @@
+<!--pages/examples/tree/tree.wxml-->
+<tree tree-data="{{treeData}}"></tree>

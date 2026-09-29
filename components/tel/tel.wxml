@@ -1,0 +1,4 @@
+<!--components/tel/tel.wxml-->
+<view bindtap='onTap'>
+  <slot></slot>
+</view>

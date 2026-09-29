@@ -1,0 +1,20 @@
+{
+  "component": true,
+  "usingComponents": {
+    "zone-tree":"/common/zone-tree/zone-tree",
+    "pricegroup":"/components/pricegroup/pricegroup",
+    "typegroup":"/components/typegroup/typegroup",
+    "ordergroup":"/components/ordergroup/ordergroup",
+    "filtergroup":"/components/filtergroup/filtergroup",
+    "multifiltergroup":"/components/multifiltergroup/multifiltergroup",
+    "filter-panel":"/components/filter-panel/filter-panel"
+  },
+  "componentGenerics":{
+    "selectable": {
+      "default": "/components/filtergroup/filtergroup"
+    },
+    "muti-selectable": {
+      "default": "/components/multifiltergroup/multifiltergroup"
+    }
+  }
+}

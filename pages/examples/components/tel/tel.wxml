@@ -1,0 +1,8 @@
+<!--pages/examples/tel/tel.wxml-->
+<view class='box'>
+  <tel phone="{{phone}}">
+    <view class='call'>
+    点击拨打电话功能
+    </view>
+  </tel>
+</view>

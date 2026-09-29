@@ -1,0 +1,15 @@
+/* pages/examples/mynavigator/mynavigator.wxss */
+.showText{
+  color: #ffffff;
+  text-align: center;
+  line-height: 80rpx;
+  height: 80rpx;
+  margin: 40rpx auto;
+  width: 80%;
+  background: blue;
+  border-radius: 6rpx;
+}
+.tpage{
+  text-align: center;
+  margin: 80rpx auto;
+}
